@@ -8,5 +8,11 @@ ordering all contigs by size, and plotting the cumulative size of the assembly v
 
 A50 uses the bio library.
 
-Home page
-:  [http://blog.malde.org/index.php/a50/]()
+Home page: [http://blog.malde.org/index.php/a50/]()
+
+# flower
+
+Flower reads SFF files from 454 sequencing and can produce a variety of outputs.  This includes a textual format intended to make the raw 
+flowgram information easily accessible.
+
+Home page: [http://blog.malde.org/index.php/flower/]()
