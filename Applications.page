@@ -1,0 +1,12 @@
+---
+toc: no
+...
+# a50
+
+A50 is a utility to evaluate genome assemblies. As an alternative to N50, which only provides a single number, A50 generates a graph by
+ordering all contigs by size, and plotting the cumulative size of the assembly vs contig numbers.   This makes it easy to compare assemblies at a glance.
+
+A50 uses the bio library.
+
+Home page
+:  [http://blog.malde.org/index.php/a50/]()
