@@ -1,0 +1,20 @@
+---
+toc: no
+...
+An important goal of the biohaskell effort is to standardize and unify libraries.  Below are the various
+libraries an their current state.
+
+# bio
+
+This library contains data types for sequences and various kinds of alignments.
+Functionality for reading and writing many different file formats.  Development is 
+driven by the needs of applications, so while large parts of the library is solid and efficient,
+other parts are less mature or feature complete.
+
+Releases
+: [http://hackage.haskell.org/package/bio]()
+Home page
+: [http://blog.malde.org/index.php/the-haskell-bioinformatics-library/]()
+Darcs repository
+: [http://malde.org/~ketil/biohaskell/biolib]()
+
