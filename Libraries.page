@@ -4,7 +4,7 @@ toc: no
 An important goal of the biohaskell effort is to standardize and unify libraries.  Below are the various
 libraries and their current state.
 
-# bio
+# [bio](/Libraries/Bio)
 
 This library contains data types for sequences and various kinds of alignments.
 Functionality for reading and writing many different file formats.  Development is 

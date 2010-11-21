@@ -1,0 +1,39 @@
+---
+title: The Bio Library
+toc: yes
+...
+# Overview
+
+This library has been developed over the last few years, and has been used in a number of [applications](/Applicatons).
+
+It contains functionality for working with sequences and alignments, including reading and writing many formats.
+
+# Functionality
+
+Sequence formats supported: Fasta, FastQ (Illumina and Sanger), 2bit, SFF, ACE.
+
+Supported alignment formats: ACE, BlastXML, PSL (Blat), Bowtie, Soap, GFF3, BED.
+
+Other formats: OBO ontology files, GOA gene associations.
+
+Algorithms: clustering, sequence alignments.
+
+# Where you can help
+
+The various sequence file formats should be standardized and better integrated.  Possibly this could be done by
+having an *IsSequence* class, containing the standard sequence functions (reading sequence data and quality, manipulating
+header, clipping, etc), and having the specific formats (like SFF's ReadBlock) be instances of this class. 
+Another aspect of this is that each format (Foo, say) should provide a default set of functions (readFoo, decodeFoo, etc)
+with predictable types.
+
+The various alignment formats (Blast, PSL, ACE) should be standardized and better integrated.  This is harder than for
+sequences, since the formats vary a lot in what precise information they provide, and a lowest common denominator is
+likely to be rather low.
+
+Most of the functionality is simple (read a file, get a lazy list of records), but we could do with more documentation.
+In particular, an examples directory would be nice, and could provide all those useful tools that are mostly trivial
+wrappers around library code.
+
+We can always use more formats. 
+
+
