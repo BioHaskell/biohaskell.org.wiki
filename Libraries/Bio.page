@@ -4,7 +4,7 @@ toc: yes
 ...
 # Overview
 
-This library has been developed over the last few years, and has been used in a number of [applications](/Applicatons).
+This library has been developed over the last few years, and has been used in a number of [applications](/Applications).
 
 It contains functionality for working with sequences and alignments, including reading and writing many formats.
 
