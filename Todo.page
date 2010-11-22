@@ -1,0 +1,9 @@
+---
+title: Todo
+toc: yes
+...
+
+# A "global" todo list
+
+- (choener) the library names 'bio' and 'biobase' are not saying very much, should we try to find better names or does nobody care?
+- (choener) I am using 'newtype', not 'data' with nullary constructors for speed. Is this relevant for 'bio'? Is there even a difference between the two anymore? (I think yes, data ctors should be ptrs still)
