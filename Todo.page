@@ -7,3 +7,5 @@ toc: yes
 
 - (choener) the library names 'bio' and 'biobase' are not saying very much, should we try to find better names or does nobody care?
 - (choener) I am using 'newtype', not 'data' with nullary constructors for speed. Is this relevant for 'bio'? Is there even a difference between the two anymore? (I think yes, data ctors should be ptrs still)
+
+- (ketil) I notice that the CSS could be improved - e.g. links in headings don't highlight in blue, and broken internal links could be red (that probably requires working with gitit.  Anybody with a black belt in CSS, feel free to volunteer!)
