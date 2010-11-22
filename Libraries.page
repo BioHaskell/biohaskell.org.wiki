@@ -18,3 +18,10 @@ Home page
 Darcs repository
 : [http://malde.org/~ketil/biohaskell/biolib]()
 
+# [Biobase](/Libraries/Biobase)
+
+Work with RNA secondary structure parameter files, transform strings into highly efficient internal format and some functions for dealing with Infernal covariance models.
+
+# [RNAFold](/Libraries/RNAFold)
+
+RNA secondary structure folding using the algorithm from the ViennaRNA 2.0 package. We only deal with 'double dangles' and no lonely pairs. (This library is for testing ghc7+vector+llvm)
