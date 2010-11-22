@@ -1,0 +1,17 @@
+---
+title: The Biobase Library
+toc: yes
+...
+# Overview
+
+Biobase contains functions for dealing with special file formats relevant for the task of RNA secondary structure determination.
+
+# Functionality
+
+Transform strings/bytestrings into an internal 'string' format. Read in and write out Turner and Vienna RNA / DNA parameter files. Read Infernal covariance model (CM) files. Parts of the library dealing with RNA are optimized for speed, using newtypes and Data.Vector.Unboxd internally; parts dealing with CMs are not optimal when it comes to speed.
+
+# Future
+
+- right now, the library is split into parts. This will change with version 0.3 (...probably)
+- in the long run, I want to use the Fasta reader from bio
+- some functions are still rather ad-hoc and need more functionality
