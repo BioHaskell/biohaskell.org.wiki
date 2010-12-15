@@ -43,7 +43,7 @@ You can then enter the resulting directory, and let cabal-install do its thing:
 
 # Downloading static binaries
 
-Sometimes, statically linked binaries are provided.  Unfortunately, Linux's libc does not really support static linking anymore, and it is very hard to make executables
+Sometimes, statically linked binaries are provided.  Unfortunately, Linux's libc does not really [support static linking anymore](http://stackoverflow.com/questions/3430400/linux-static-linking-is-dead), and it is very hard to make executables
 that will run on different Linux distributions.  One common problem is getting this error:
 
     clonesim-0.2.6: mkTextEncoding: invalid argument (Invalid argument)
