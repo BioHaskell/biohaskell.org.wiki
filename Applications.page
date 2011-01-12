@@ -38,4 +38,8 @@ with a separate tool, *clonesim*, that simulates clones as random
 fragments of the input sequences, and *flowsim* which simulates the
 pyrosequencing reaction and generates the corresponding SFF file.
 
+The development version (available from the [darcs repo](http://malde.org/~ketil/biohaskell/flowsim)) supports quality clipping,
+non-uniform clone coverage, adapter sequences
+(which aren't always properly clipped by the 454 pipeline), and PCR mutations.
+
 Home page: [http://blog.malde.org/index.php/flowsim/]()
