@@ -5,10 +5,12 @@ toc: no
 
 There are a few options when it comes to installation of programs in Haskell, the easiest
 is to install the [GHC](http://www.haskell.org/ghc/) compiler and the [cabal-install](http://www.haskell.org/haskellwiki/Cabal-Install) tool from your OS distribution, and then the commands
+
 ~~~
 cabal update
 cabal install <program>
 ~~~
+
 should Just Work.  For more information, see [this page](Installation).
 
 # List of Applications
