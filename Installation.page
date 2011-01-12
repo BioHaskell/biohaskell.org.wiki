@@ -48,7 +48,11 @@ that will run on different Linux distributions.  One common problem is getting t
 
     clonesim-0.2.6: mkTextEncoding: invalid argument (Invalid argument)
 
-You can work around some of the problems by setting the GCONV_PATH correctly, e.g. on a Red Hat system, run:
+or sometimes:
+
+    openFile: invalid argument (Invalid argument)
+
+You can [work around](http://blog.malde.org/index.php/2010/05/22/snagged/) some of the problems by setting the GCONV_PATH correctly, e.g. on a Red Hat system, run:
 
     export GCONV_PATH=/usr/lib/lib64
 
