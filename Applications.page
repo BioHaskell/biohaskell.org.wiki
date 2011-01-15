@@ -15,7 +15,7 @@ should Just Work.  For more information, see [this page](Installation).
 
 # List of Applications
 
-## a50
+## A50
 
 A50 is a utility to evaluate genome assemblies. As an alternative to N50, which only provides a single number, A50 generates a graph by
 ordering all contigs by size, and plotting the cumulative size of the assembly vs contig numbers.   This makes it easy to compare assemblies at a glance.
@@ -24,16 +24,16 @@ A50 uses the bio library.
 
 Home page: [http://blog.malde.org/index.php/a50/]()
 
-## flower
+## [Flower](Applications/Flower)
 
 Flower reads SFF files from 454 sequencing and can produce a variety of outputs.  This includes a textual format intended to make the raw 
 flowgram information easily accessible.
 
 Home page: [http://blog.malde.org/index.php/flower/]()
 
-## flowsim
+## [FlowSim](Applications/FlowSim)
 
-[FlowSim](Applications/FlowSim) is a simulator for 454 [pyrosequencing](http://).  It comes
+FlowSim is a simulator pipeline for 454 [pyrosequencing](http://).  It comes
 with a separate tool, *clonesim*, that simulates clones as random
 fragments of the input sequences, and *flowsim* which simulates the
 pyrosequencing reaction and generates the corresponding SFF file.
