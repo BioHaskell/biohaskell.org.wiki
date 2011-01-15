@@ -33,7 +33,7 @@ Home page: [http://blog.malde.org/index.php/flower/]()
 
 ## [FlowSim](Applications/FlowSim)
 
-FlowSim is a simulator pipeline for 454 [pyrosequencing](http://).  It comes
+FlowSim is a simulator pipeline for 454 [pyrosequencing](http://en.wikipedia.org/wiki/Pyrosequencing).  It comes
 with a separate tool, *clonesim*, that simulates clones as random
 fragments of the input sequences, and *flowsim* which simulates the
 pyrosequencing reaction and generates the corresponding SFF file.
