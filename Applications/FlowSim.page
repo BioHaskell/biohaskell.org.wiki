@@ -54,7 +54,8 @@ caused by too low amounts of input DNA.  The duplicator is an attempt to simulat
 
 ### flowsim
 
-The final stage is the actual pyrosequencing process, where each input clone is converted to a series of light signals, the intensity of which corresponding to homopolymer lengths.  Each homopolymer length 
+The final stage is the actual pyrosequencing process, where each input clone is converted to a series of light signals, the intensity of which corresponding to homopolymer lengths.  Each homopolymer length is converted to a flow value which is adjusted according to its flow distribution.  Then the resulting flows are base called, and 
+quality filters applied (including adapter masking), and the resulting reads are output in an SFF file.
 
 ## Examples
 
