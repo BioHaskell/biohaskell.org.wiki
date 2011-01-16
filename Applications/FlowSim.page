@@ -15,6 +15,8 @@ The various tools are designed to use the standard Fasta format for input and ou
 the default is to write to stdin and stdout, and to link them together using Unix pipes.  In any case, it is easy to add your own programs, for instance
 to support mate-pair libraries, or to replace individual steps with your own programs.
 
+Most of the tools provide a *--help* option, which will list the available configuration options.
+
 ## Components
 
 The following sections describe the utilities that comprise FlowSim, more or less in the sequence they should be applied:
