@@ -22,14 +22,14 @@ ordering all contigs by size, and plotting the cumulative size of the assembly v
 
 A50 uses the bio library.
 
-Home page: [http://blog.malde.org/index.php/a50/]()
+Home page: <http://blog.malde.org/index.php/a50/>
 
 ## [Flower](Applications/Flower)
 
 Flower reads SFF files from 454 sequencing and can produce a variety of outputs.  This includes a textual format intended to make the raw 
 flowgram information easily accessible.
 
-Home page: [http://blog.malde.org/index.php/flower/]()
+Home page: <http://blog.malde.org/index.php/flower/>
 
 ## [FlowSim](Applications/FlowSim)
 
@@ -42,4 +42,4 @@ The development version (available from the [darcs repo](http://malde.org/~ketil
 non-uniform clone coverage, adapter sequences
 (which aren't always properly clipped by the 454 pipeline), and PCR mutations.
 
-Old home page: [http://blog.malde.org/index.php/flowsim/]()
+Old home page: <http://blog.malde.org/index.php/flowsim/>
