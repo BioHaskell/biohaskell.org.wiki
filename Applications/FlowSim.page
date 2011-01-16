@@ -1,8 +1,45 @@
 ---
 title: FlowSim - a simulation pipeline for pyrosequencing data
-toc: no
+toc: yes
 ...
 
-FlowSim
+# FlowSim
 
-If you visit this page, and it still contains this message, email ketil at malde dot org and complain.
+FlowSim is a suite of tools for simulating the 454 pyrosequencing process.  It is based on the characteristics of real
+454 data, and attempts to model the known aspects of the process.
+
+## Overview
+
+The various tools are designed to use the standard Fasta format for input and output, and although they support reading from and writing to files,
+the default is to write to stdin and stdout, and to link them together using Unix pipes.  In any case, it is easy to add your own programs, for instance
+to support mate-pair libraries, or to replace individual steps with your own programs.
+
+## Components
+
+The following sections describe the utilities that comprise FlowSim, more or less in the sequence they should be applied:
+
+### clonesim
+
+Clonesim simulates the shearing step, which typically breaks an input genome into random fragments.  It supports user selected distribution
+of lengths (e.g. uniform, normal, or log-normal distributions), but only uniformly distributed positions at this point.
+
+### gelfilter
+
+Often, a gel is used for selecting a certain range of clone lengths.  This (embarassingly simple) utility takes a set of input sequences,
+and removes sequences that are either shorter than the minimum or longer than the maximum sizes.  It will currently only read from stdin
+and write to stdout.
+
+Usage: 
+
+    gelfilter min max
+
+### kitsim
+
+
+
+### mutator
+
+### duplicator
+
+### flowsim
+
