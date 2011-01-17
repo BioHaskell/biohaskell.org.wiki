@@ -35,7 +35,7 @@ but obviously, this only works for one output type, if you want more than one, o
 
 ### FastQ
 
-A format that is gaining ground is the FastQ format. Unfortunately, there is (at least) two different interpretations
+A format that is gaining ground is the FastQ format. Unfortunately, there is (at least) [two different interpretations](en.wikipedia.org/wiki/FASTQ_format )
 of the quality values, so we have two options supporting this.  To output FastQ with Sanger/Phred style qualities:
 
     flower input.sff -Q=output.fastq
