@@ -20,7 +20,7 @@ Darcs repository
 
 # [Biobase](/Libraries/Biobase)
 
-Work with RNA secondary structure parameter files, transform strings into highly efficient internal format and some functions for dealing with Infernal covariance models.
+Work with RNA secondary structure parameter files, transform strings into highly efficient internal format and some functions for dealing with Infernal covariance models. The library will be extended with several "DataSource"s soon. This will allow users to import typical data easily.
 
 Note: the other libraries Biobase* are deprecated, their functionality is now included in Biobase.
 
