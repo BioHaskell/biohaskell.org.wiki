@@ -83,6 +83,12 @@ While most options for these utilities are optional and have (hopefully sensible
 
 ## Examples
 
+Given an input genome in *input.fasta*, a simple simulation could be
+
+    clonesim -c 10000 input.fasta | kitsim | flowsim -o output.sff
+
+This will make 10K random fragments from the input sequences, tack on adapters (this is necessary because of flowsim's filter
+that removes all reads that don't start with the key sequence), and simulate pyrosequencing, using the default generation.
 
 ## Further information
 
