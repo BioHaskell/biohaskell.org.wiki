@@ -16,3 +16,4 @@ Transform strings/bytestrings into an internal 'string' format. Read in and writ
 - in the long run, I want to use the Fasta reader from bio
 - some functions are still rather ad-hoc and need more functionality
 - in spring 2011: more functions for handling RNA, Stockholm files, covariance models
+- "DataSource"s will come soon, allowing users to easily and efficiently load some common formats (except fasta which is provided by "bio")
