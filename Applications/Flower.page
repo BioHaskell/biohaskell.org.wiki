@@ -88,3 +88,5 @@ Flower also supports outputting a histogram of flow values (-h), and a verbose (
 The old home page is here: [http://blog.malde.org/index.php/flower]()
 
 Flower on HackageDB: [http://hackage.haskell.org/package/flower]()
+
+Darcs source repository: [http://malde.org/~ketil/biohaskell/flower]()
