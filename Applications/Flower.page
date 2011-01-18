@@ -11,7 +11,11 @@ the traditional Fasta format, the SFF files also contain more detailed informati
 easy access to this information can be important, e.g. to accurately assess sequence errors.
 
 Flower is an alternative to 454's proprietary tools for dealing with SFF files, basically providing an interface
-to functionality from the [bio](/Libraries/Bio) library.
+to functionality from the [bio](/Libraries/Bio) library.  To install it, use 
+
+    cabal install flower
+
+or see the [installation](/Installation) page for details.
 
 ## Output formats
 
