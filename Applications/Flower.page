@@ -23,10 +23,10 @@ Flower can summarize information from its input in two ways, either output heade
 output a summary of each read (-s).  The header information just tells you the location of the index in the SFF file (probably not terribly useful?),
 the number of reads, the flow length, and the key that each read is supposed to start with.  Read summaries look like this:
 
-   # name........  date......      time....        reg     trim_l  trim_r  x_loc   y_loc   len     K2      trimK2  ncount  avgQ    travgQ
-   FQNS9YO01C29CP  2009-02-09      13:04:36        01      5       60      1150    647     300     0.67    0.77    0       25.15   35.64
-   FQNS9YO01AINLO  2009-02-09      13:04:36        01      5       340     95      1386    384     0.65    0.66    0       26.63   28.08
-   FQNS9YO01DTOTU  2009-02-09      13:04:36        01      5       202     1451    864     302     0.59    0.81    1       26.13   39.01
+    # name........  date......      time....        reg     trim_l  trim_r  x_loc   y_loc   len     K2      trimK2  ncount  avgQ    travgQ
+    FQNS9YO01C29CP  2009-02-09      13:04:36        01      5       60      1150    647     300     0.67    0.77    0       25.15   35.64
+    FQNS9YO01AINLO  2009-02-09      13:04:36        01      5       340     95      1386    384     0.65    0.66    0       26.63   28.08
+    FQNS9YO01DTOTU  2009-02-09      13:04:36        01      5       202     1451    864     302     0.59    0.81    1       26.13   39.01
 
 The fields are, from left to right: the read name, the date, time, and plate region (as encoded in the read name, question marks if the read name won't parse),
 left and right clipping position, x and y location on the plate, read length, K² (a measure of how much the flow values deviate from integrals), K² for the trimmed
