@@ -19,6 +19,11 @@ Other formats: OBO ontology files, GOA gene associations.
 
 Algorithms: clustering, sequence alignments.
 
+## Examples
+
+Starting with version 0.5, there is an /examples directory, where you will find some simple
+applications, illustrating how to use various functionality.
+
 # Where you can help
 
 The various sequence file formats should be standardized and better integrated.  Possibly this could be done by
