@@ -17,6 +17,9 @@ to functionality from the [bio](/Libraries/Bio) library.  To install it, use
 
 or see the [installation](/Installation) page for details.
 
+Flower now comes with a small test script ("test.sh") which downloads an SFF file and verifies a few of the output formats
+against a manually checked reference.
+
 ## Output formats
 
 Flower reads one or more SFF files, and outputs information in one or more formats.
