@@ -122,8 +122,7 @@ sff2fastq        N/A            N/A     10.4
 
 Performance of alternatives for extracting sequences from SFF
 files.  All times are in seconds, using a 3.4GHz CPU, using a 2.2Gb SFF file (approx. 700K Titanium reads)
-as the input.
-
+as the input.  The sffinfo program is Roche's proprietary utility, [sff_extract](http://bioinf.comav.upv.es/sff_extract/index.html) is a Python script by Jose Blanca, and [sff2fastq](http://indraniel.wordpress.com/2010/04/23/sff2fastq/) is a C utlitity by Indraniel Das.
 
 ## Further information
 
