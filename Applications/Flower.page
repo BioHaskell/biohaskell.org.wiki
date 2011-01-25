@@ -111,6 +111,20 @@ In any case, for all output formats, the part of the read that is between trimpo
 
 Flower also supports outputting a histogram of flow values (-h), and a verbose (and slow) tabular format (-F).  These are mostly useful for debugging and statistical analysis of SFF files.
 
+# Performance
+
+program       fasta     fasta+qual    fastq
+-----------  -------   ------------  -------
+flower          21.4          146.5     23.1
+sffinfo         23.0           77.0      N/A
+sff_extract    234.2          233.1    163.2
+sff2fastq        N/A            N/A     10.4
+
+Performance of alternatives for extracting sequences from SFF
+files.  All times are in seconds, using a 3.4GHz CPU, using a 2.2Gb SFF file (approx. 700K Titanium reads)
+as the input.
+
+
 ## Further information
 
 The old home page is here: [http://blog.malde.org/index.php/flower]()
