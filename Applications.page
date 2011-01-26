@@ -43,3 +43,8 @@ non-uniform clone coverage, adapter sequences
 (which aren't always properly clipped by the 454 pipeline), and PCR mutations.
 
 Old home page: <http://blog.malde.org/index.php/flowsim/>
+
+## Simple [examples](/Applications/Bio-examples)
+
+The [bio library](/Libraries/Bio) contains a set of small programs meant to both illustrate library usage as well as provide 
+useful bioinformatics tools.
