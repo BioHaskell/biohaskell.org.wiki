@@ -8,6 +8,7 @@ The 'bio' library contains a directory /examples that are intended to
 demonstrate various useful functionality, as well as being useful tools
 in their own right.  Their main purpose is educational, however, so they are
 all very simple, typically just a couple of lines, and with a minimum of dependencies.
+So don't expect informative error messages, help output, or even sensible option handling!
 
 By building or installing the bio library, you will also build or install these executables.  To avoid that,
 unset the 'examples' flag to cabal, e.g:
