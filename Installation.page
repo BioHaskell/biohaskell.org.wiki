@@ -10,7 +10,7 @@ that it will be fixed.  Unfortunately, not all the interesting software is yet p
 # Using cabal-install and Hackage
 
 This is probably the easiest approach.  You need to install the GHC compiler and the cabal-install tool.  If your OS distribution
-provides the [Haskell Platform](http://hackage.haskell.org/platform/), installing that should get you all you need.  So e.g. to install *[flowsim](Applications/flowsim)* on Debian, you could write:
+provides the [Haskell Platform](http://hackage.haskell.org/platform/), installing that should get you all you need.  So e.g. to install *[flowsim](Applications/FlowSim)* on Debian, you could write:
 
     sudo apt-get install ghc cabal-install
     cabal update
