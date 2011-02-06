@@ -1,0 +1,13 @@
+Best Practices
+==============
+
+For projects with a working `*.cabal` file
+---
+
+1. install [cabal-dev](http://hackage.haskell.org/package/cabal-dev)
+2. execute `cabal-dev init`
+3. execute `cabal-dev install-deps`
+4. a local environment now lives under cabal-dev; the folder can be deleted at will
+5. execute `cabal-dev ghci` to get into interactive mode
+
+The above commands provide a localized environment for each new project which should help with Haskell's own version of DLL hell ;-)
