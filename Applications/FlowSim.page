@@ -10,6 +10,22 @@ FlowSim is a suite of tools for simulating the 454 pyrosequencing process.  It i
 454 data, and attempts to model the known aspects of the process.  This page is intended to replace the
 [previous home page](http://blog.malde.org/index.php/flowsim/) for FlowSim.
 
+## Installation
+
+Please see the [installation instructions](/Installation), with the following caveat:  flower 2.8 requires bio >0.4, but there was an incompatible change in 0.5.
+Thus either do:
+
+    cabal install bio-0.4.6
+    cabal install flowsim
+
+or
+
+    darcs get http://malde.org/~ketil/biohaskell/flowsim
+    cd flowsim
+    cabal install
+
+Or just wait for a new release of flowsim (with version >0.2.8).
+
 ## Overview
 
 The various tools are designed to use the standard Fasta format for input and output, and although they support reading from and writing to files,
