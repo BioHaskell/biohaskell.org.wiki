@@ -27,3 +27,7 @@ Note: the other libraries Biobase* are deprecated, their functionality is now in
 # [RNAFold](/Libraries/RNAFold)
 
 RNA secondary structure folding using the algorithm from the ViennaRNA 2.0 package. We only deal with 'double dangles' and no lonely pairs. (This library is for testing ghc7+vector+llvm)
+
+# SeqLoc
+
+The [seqloc library](http://hackage.haskell.org/package/seqloc) by Nick Ignolia provides facilities for working with sequence locations, for instance to describe and manipulate genome annotations.
