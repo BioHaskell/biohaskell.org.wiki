@@ -31,3 +31,7 @@ RNA secondary structure folding using the algorithm from the ViennaRNA 2.0 packa
 # SeqLoc
 
 The [seqloc library](http://hackage.haskell.org/package/seqloc) by Nick Ignolia provides facilities for working with sequence locations, for instance to describe and manipulate genome annotations.
+
+# samtools
+
+For reading BAM files (which are *B*inary SAM files), there is a [samtools](http://www.ingolia-lab.org/software/samtools/) library, with separate libraries providing iteratee and enumerator interfaces.  Available on [Hackage](http://hackage.haskell.org/package/samtools).
