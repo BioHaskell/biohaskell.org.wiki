@@ -12,19 +12,17 @@ FlowSim is a suite of tools for simulating the 454 pyrosequencing process.  It i
 
 ## Installation
 
-Please see the [installation instructions](/Installation), with the following caveat:  flower 2.8 requires bio >0.4, but there was an incompatible change in 0.5.
-Thus either do:
+Please see the [installation instructions](/Installation), with the following caveat:  the old version of flower (i.e. version 0.2.8) requires bio >0.4, but there was an incompatible change in 0.5.
 
-    cabal install bio-0.4.6
+If you have ghc and cabal installed, a simple
+
     cabal install flowsim
 
-or
+should work.  Or to build it from source, you can do:
 
     darcs get http://malde.org/~ketil/biohaskell/flowsim
     cd flowsim
     cabal install
-
-Or just wait for a new release of flowsim (with version >0.2.8).
 
 ## Overview
 
