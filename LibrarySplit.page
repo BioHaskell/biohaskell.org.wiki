@@ -15,6 +15,10 @@
 - stockholm files
 - covariance models
 
+**biobase-mafft**
+
+- reading of mafft files
+
 ## further libraries
 
 **rnafold**
@@ -30,3 +34,10 @@
 **rnawolf**
 
 - extended rna secondary structure folding
+
+## expected dependencies
+
+- enumerator
+- attoparsec
+- deepseq (for NFData instances)
+- ghc >= 7 (later maybe even 7.2 as I'd like to use generics more)
