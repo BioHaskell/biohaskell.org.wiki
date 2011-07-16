@@ -1,0 +1,32 @@
+# library splitting
+
+## biobase libraries
+
+**biobase-rna**
+
+- rna primary and secondary structure
+- tree-based representations
+- some datasources reading and writing dot-bracket and similar notations (e.g. rnastrand data)
+
+**biobase-infernal**
+
+- verbose hits
+- terse hits (tabulated hits)
+- stockholm files
+- covariance models
+
+## further libraries
+
+**rnafold**
+
+- vienna rnafold v2.0
+- im- and exporting of turner and vienna tables
+
+**mc-fold-dp**
+
+- asymptotically fast reimplementation of mc-fold (parisien, major, 2008)
+- importing of mcfold-db
+
+**rnawolf**
+
+- extended rna secondary structure folding
