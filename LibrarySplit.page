@@ -1,3 +1,15 @@
+# new libraries
+
+The following libraries are "kind of" new. Mostly, they have been part of some package but are sufficiently different that they can stand apart from bioinformatics in general.
+
+**passive-aggressive optimization**
+
+An optimization scheme that has been used successfully for NLP, RNA secondary structure and other tasks (I guess ;-).
+
+**convex optimization**
+
+Depending on time constraints, a variant of the Haskell GLPK library, but for convex optimizers.
+
 # library splitting
 
 ## biobase libraries
