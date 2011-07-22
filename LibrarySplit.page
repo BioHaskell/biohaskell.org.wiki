@@ -12,6 +12,19 @@ Depending on time constraints, a variant of the Haskell GLPK library, but for co
 
 # library splitting
 
+## bio lib
+
+The old [bio](Libraries/Bio) library contains a variety of functionality.  The plan is to split this up into smaller and more
+focused libraries with a minimum of dependencies.  For backwards compatibility, the next version (i.e. 0.6) of the bio library will then re-export these.
+
+**biocore** contains a set of definitions useful for large set of bioinformatics solutions, and using it will aid consistency and
+compatibility.  Thus, most other libraries should depend on
+this for their basic definitions, and biocore should be amended with further definitions that are general and unambigous and have limited external dependencies.
+
+**biosff** contains functionality for SFF files (Roche 454 and Ion Torrent sequences), and bundles the **[flower](Applications/Flower)** program.
+
+Further developments will involve factoring out more chunks of the library in a similar way.  Then, all existing applications will be tested to work with version 0.6, and then new releases will be developed depending directly on the smaller libraries.
+
 ## biobase libraries
 
 **biobase-rna**
