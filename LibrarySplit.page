@@ -27,11 +27,12 @@ Further developments will involve factoring out more chunks of the library in a 
 
 ## biobase libraries
 
-**biobase-rna**
+**biobase-xna**
 
 - rna primary and secondary structure
 - tree-based representations
 - some datasources reading and writing dot-bracket and similar notations (e.g. rnastrand data)
+- named -xna instead to support both -dna and -rna. The internals are a bit rough, but since this is targeting high-performance stuff, it is ok
 
 **biobase-infernal**
 
