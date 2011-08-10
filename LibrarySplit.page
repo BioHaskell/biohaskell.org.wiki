@@ -23,9 +23,9 @@ this for their basic definitions, and biocore should be amended with further def
 
 **biosff** contains functionality for SFF files (Roche 454 and Ion Torrent sequences), and bundles the **[flower](Applications/Flower)** program.
 
-Further developments will involve factoring out more chunks of the library in a similar way.  Then, all existing applications will be tested to work with version 0.6, and then new releases will be developed depending directly on the smaller libraries.
-
 **biopsl** contains the (very simple) functionality for parsing and unparsing PSL files (e.g. from BLAT alignments).
+
+Further developments will involve factoring out more chunks of the library in a similar way.  Then, all existing applications will be tested to work with version 0.6, and then new releases will be developed depending directly on the smaller libraries.
 
 ## biobase libraries
 
