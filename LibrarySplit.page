@@ -66,6 +66,10 @@ Further developments will involve factoring out more chunks of the library in a 
 **RNAwolf**
 
 - extended rna secondary structure folding
+- version 0.3 includes full stacking
+- folding is reasonably fast due to the use of additional arrays (expect to fold 300-500 nt in seconds)
+- 2-diagrams will be back soon, if no bugs show up
+- complete 2-diagrams for multibranched loops will follow later due to the large constant overhead
 
 ## expected dependencies
 
