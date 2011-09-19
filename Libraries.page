@@ -4,12 +4,31 @@ toc: no
 An important goal of the biohaskell effort is to standardize and unify libraries.  Below are the various
 libraries and their current state.
 
+# biocore
+
+This contains (very) basic functionality and data types intended to be shared among other libraries.
+Using it ensures that libraries are compatible, and that the same types are used to represent the same things.
+
+# biopsl
+
+A small library enabling reading and writing of PSL files, as output by e.g. BLAT.  It also contains the psluniq executable, which
+is an efficient way to extract only the best hit for each query sequence.
+
+# biosff
+
+Functionality for dealing with SFF files, as produced by Roche 454 and ABI Ion Torrent sequences.  Includes the flower executable, which
+can convert SFF files into a variety of formats.
+
+Contains functionality 
+
 # [bio](/Libraries/Bio)
 
 This library contains data types for sequences and various kinds of alignments.
 Functionality for reading and writing many different file formats.  Development is 
 driven by the needs of applications, so while large parts of the library is solid and efficient,
 other parts are less mature or feature complete.
+
+No new development will take place here, and functionality will gradually be ported from this library and rolled out as several smaller libraries, based on biocore.
 
 Releases
 : [http://hackage.haskell.org/package/bio]()
