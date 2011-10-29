@@ -54,3 +54,7 @@ The [seqloc library](http://hackage.haskell.org/package/seqloc) by Nick Ignolia 
 # samtools
 
 For reading BAM files (which are *B*inary SAM files), there is a [samtools](http://www.ingolia-lab.org/software/samtools/) library, with separate libraries providing iteratee and enumerator interfaces.  Available on [Hackage](http://hackage.haskell.org/package/samtools).
+
+# biostockholm
+
+The [biostockholm package](http://hackage.haskell.org/package/biostockholm) supports parsing and pretty printing of files in Stockholm 1.0 format.  These formats are used by [Pfam](http://pfam.sanger.ac.uk/) and [Rfam](http://rfam.sanger.ac.uk/) for multiple sequence alignments.
