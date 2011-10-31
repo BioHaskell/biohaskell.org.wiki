@@ -12,7 +12,16 @@ If you want to participate in the [community](Community), please subscribe to th
 
 During the hackathon in Vienna we decided to split our libraries into smaller packages that are more user-friendly. Take a look here: [LibrarySplit](http://www.biohaskell.org/LibrarySplit) or here: [bio split](http://blog.malde.org/index.php/2011/07/16/project-vienna/). Some more-or-less thought-out comments on iteratees [here](iteratees).
 
+# What is Haskell?
+
+[Haskell](http://haskell.org) is a modern, functional programming language with an advanced type system and non-strict semantics.  If you are used to programming in imperative languages, you will find Haskell offers very different approaches to developing software.  Try it!
+
+# What is Bioinformatics?
+
+Bioinformatics is the branch of computer science that deals with biological data, mainly on the molecular level.  Current advances in biology has
+led to tremendous amounts of data on genes and genomes, proteins, and complex interaction.  The field spans from databases to visualization to algorithms for analysis.
+
 # What is Biohaskell?
 
 Biohaskell - the name, the mailing list, the logo, this wiki - is intended as an umbrella for software that is implemented in Haskell for working with biological data.
-If you are developing software that fits the bill, you are by definition a Biohaskell developer, and encouraged to make use of those resources.
+If you are developing software that fits the bill, you are by definition a Biohaskell developer, and encouraged to make use of those resources, and in particular, to subscribe to the mailing list.  Welcome!
