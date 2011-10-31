@@ -26,20 +26,11 @@ Starting with version 0.5, there is an /examples directory, where you will find 
 
 # Where you can help
 
-The various sequence file formats should be standardized and better integrated.  Possibly this could be done by
-having an *IsSequence* class, containing the standard sequence functions (reading sequence data and quality, manipulating
-header, clipping, etc), and having the specific formats (like SFF's ReadBlock) be instances of this class. 
-Another aspect of this is that each format (Foo, say) should provide a default set of functions (readFoo, decodeFoo, etc)
-with predictable types.
+This library is in maintenance mode, which means no new functionality will be added beyond bug fixes,
+and its functionality will gradually be migrated out into smaller, more specialized libraries that
+use the [biocore](/Libraries/biocore) library.
 
-The various alignment formats (Blast, PSL, ACE) should be standardized and better integrated.  This is harder than for
-sequences, since the formats vary a lot in what precise information they provide, and a lowest common denominator is
-likely to be rather low.
-
-Most of the functionality is simple (read a file, get a lazy list of records), but we could do with more documentation.
-In particular, an examples directory would be nice, and could provide all those useful tools that are mostly trivial
-wrappers around library code.
-
-We can always use more formats. 
+If you find you need some of the functionality, you might want to consider factoring it out, and wrapping
+it up as a separate library.
 
 
