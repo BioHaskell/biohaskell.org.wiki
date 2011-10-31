@@ -19,8 +19,6 @@ is an efficient way to extract only the best hit for each query sequence.
 Functionality for dealing with SFF files, as produced by Roche 454 and ABI Ion Torrent sequences.  Includes the flower executable, which
 can convert SFF files into a variety of formats.
 
-Contains functionality 
-
 # [bio](/Libraries/Bio)
 
 This library contains data types for sequences and various kinds of alignments.
