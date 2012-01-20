@@ -128,6 +128,5 @@ as the input.  The sffinfo program is Roche's proprietary utility, [sff_extract]
 
 The old home page is here: [http://blog.malde.org/index.php/flower]()
 
-Flower on HackageDB: [http://hackage.haskell.org/package/flower]()
-
-Darcs source repository: [http://malde.org/~ketil/biohaskell/flower]()
+The biosff library on HackageDB: [http://hackage.haskell.org/package/biosff]()
+and darcs source repository: [http://malde.org/~ketil/biohaskell/biosff]()
