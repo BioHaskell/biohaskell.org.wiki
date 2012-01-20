@@ -109,7 +109,7 @@ In any case, for all output formats, the part of the read that is between trimpo
 
 ### Other formats
 
-Flower also supports outputting a histogram of flow values (-h), and a verbose (and slow) tabular format (-F).  These are mostly useful for debugging and statistical analysis of SFF files.
+Flower also supports outputting a histogram of flow values for each nucleotide (-h), a histogram of flow values by flow value and flow position, and a verbose (and slow) tabular flow value dump (-F).  These are mostly useful for debugging and statistical analysis of SFF files.
 
 # Performance
 
