@@ -19,6 +19,10 @@ is an efficient way to extract only the best hit for each query sequence.
 Functionality for dealing with SFF files, as produced by Roche 454 and ABI Ion Torrent sequences.  Includes the flower executable, which
 can convert SFF files into a variety of formats.
 
+# biostockholm
+
+The [biostockholm package](http://hackage.haskell.org/package/biostockholm) supports parsing and rendering of files in Stockholm 1.0 format.  These formats are used by [Pfam](http://pfam.sanger.ac.uk/) and [Rfam](http://rfam.sanger.ac.uk/) for multiple sequence alignments.  The library supports both an streaming interface that runs in constant memory and a convenient document interface that uses as much memory as the largest family in the Stockholm file.  Both interfaces are accessed using the [conduit](http://hackage.haskell.org/package/conduit) but a lazy version for the document interface is provided for one-off scripts.
+
 # [bio](/Libraries/Bio)
 
 This library contains data types for sequences and various kinds of alignments.
@@ -52,7 +56,3 @@ The [seqloc library](http://hackage.haskell.org/package/seqloc) by Nick Ignolia 
 # samtools
 
 For reading BAM files (which are *B*inary SAM files), there is a [samtools](http://www.ingolia-lab.org/software/samtools/) library, with separate libraries providing iteratee and enumerator interfaces.  Available on [Hackage](http://hackage.haskell.org/package/samtools).
-
-# biostockholm
-
-The [biostockholm package](http://hackage.haskell.org/package/biostockholm) supports parsing and pretty printing of files in Stockholm 1.0 format.  These formats are used by [Pfam](http://pfam.sanger.ac.uk/) and [Rfam](http://rfam.sanger.ac.uk/) for multiple sequence alignments.
