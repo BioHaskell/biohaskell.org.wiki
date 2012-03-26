@@ -27,7 +27,7 @@ Home page: <http://blog.malde.org/index.php/a50/>
 ## [Flower](Applications/Flower)
 
 Flower reads SFF files from 454 sequencing and can produce a variety of outputs.  This includes a textual format intended to make the raw 
-flowgram information easily accessible.
+flowgram information easily accessible.  Flower is now part of the [biosff](Libraries/biosff) package.
 
 Old home page: <http://blog.malde.org/index.php/flower/>
 
