@@ -9,7 +9,7 @@ libraries and their current state.
 This contains (very) basic functionality and data types intended to be shared among other libraries.
 Using it ensures that libraries are compatible, and that the same types are used to represent the same things.
 
-# biopsl
+# [biopsl](Libraries/biopsl)
 
 A small library enabling reading and writing of PSL files, as output by e.g. BLAT.  It also contains some example programs, including
 
