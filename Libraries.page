@@ -11,8 +11,11 @@ Using it ensures that libraries are compatible, and that the same types are used
 
 # biopsl
 
-A small library enabling reading and writing of PSL files, as output by e.g. BLAT.  It also contains the psluniq executable, which
-is an efficient way to extract only the best hit for each query sequence.
+A small library enabling reading and writing of PSL files, as output by e.g. BLAT.  It also contains some example programs, including
+
+ * psluniq - extract the best hit for each query
+ * pslfilter - extract hits based on coverage, identity, or umatched overhang.
+ * pslcov - more specialized filtering on coverage.
 
 # biosff
 
