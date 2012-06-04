@@ -27,8 +27,6 @@ A50 uses the bio library.
 Flower reads SFF files from 454 sequencing and can produce a variety of outputs.  This includes a textual format intended to make the raw 
 flowgram information easily accessible.  Flower is now part of the [biosff](Libraries/biosff) package.
 
-Old home page: <http://blog.malde.org/index.php/flower/>
-
 ## [FlowSim](Applications/FlowSim)
 
 FlowSim is a simulator pipeline for 454 [pyrosequencing](http://en.wikipedia.org/wiki/Pyrosequencing).  It comes
@@ -39,8 +37,6 @@ pyrosequencing reaction and generates the corresponding SFF file.
 The development version (available from the [darcs repo](http://malde.org/~ketil/biohaskell/flowsim)) supports quality clipping,
 non-uniform clone coverage, adapter sequences
 (which aren't always properly clipped by the 454 pipeline), and PCR mutations.
-
-Old home page: <http://blog.malde.org/index.php/flowsim/>
 
 ## Simple [examples](/Applications/Bio-examples)
 
