@@ -27,6 +27,14 @@ The following are currently done, and availabe via (darcs get) [http://malde.org
 
 **biopsl** contains the (very simple) functionality for parsing and unparsing PSL files (e.g. from BLAT alignments).
 
+Three other libraries have been split off and made available via (darcs get ) [http://patch-tag.com:/r/dfornika/]()$LIBRARY_NAME and also via hackage.
+
+**biophd** Library for reading phd sequence files.
+
+**bioace** Library for reading ace assembly files.
+
+**bioalign** Data structures and helper functions for calculating alignments.
+
 Further developments will involve factoring out more chunks of the library in a similar way.  Then, all existing applications will be tested to work with version 0.6, and then new releases will be developed depending directly on the smaller libraries.
 
 ## biobase libraries
