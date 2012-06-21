@@ -29,11 +29,11 @@ The following are currently done, and availabe via (darcs get) [http://malde.org
 
 Three other libraries have been split off and made available via (darcs get ) [http://patch-tag.com:/r/dfornika/]()$LIBRARY_NAME and also via hackage.
 
-**biophd** Library for reading phd sequence files.
+**[biophd](https://patch-tag.com/r/dfornika/biophd/wiki/)** Library for reading phd sequence files.
 
-**bioace** Library for reading ace assembly files.
+**[bioace](https://patch-tag.com/r/dfornika/bioace/wiki/)** Library for reading ace assembly files.
 
-**bioalign** Data structures and helper functions for calculating alignments.
+**[bioalign](https://patch-tag.com/r/dfornika/bioalign/wiki/)** Data structures and helper functions for calculating alignments.
 
 Further developments will involve factoring out more chunks of the library in a similar way.  Then, all existing applications will be tested to work with version 0.6, and then new releases will be developed depending directly on the smaller libraries.
 
