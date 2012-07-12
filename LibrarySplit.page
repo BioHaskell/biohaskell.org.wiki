@@ -35,6 +35,8 @@ Three other libraries have been split off and made available via (darcs get ) [h
 
 **[bioalign](https://patch-tag.com/r/dfornika/bioalign/wiki/)** Data structures and helper functions for calculating alignments.
 
+**[biofasta](https://patch-tag.com/r/dfornika/biofasta/wiki/)** Library for reading fasta sequence files.
+
 Further developments will involve factoring out more chunks of the library in a similar way.  Then, all existing applications will be tested to work with version 0.6, and then new releases will be developed depending directly on the smaller libraries.
 
 ## biobase libraries
