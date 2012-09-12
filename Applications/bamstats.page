@@ -1,6 +1,6 @@
 # Bamstats
 
-Calculate statistics on BAM file insert sizes.  Help output:
+Calculate statistics on BAM file insert sizes.  Help output below, more detailed information can be found [here](http://blog.malde.org/posts/bamstats.html)'.  Darcs source code repository at [http://malde.org/~ketil/biohaskell/bamstats/]().
 
 ~~~~~~~~
 bam v0.3, ©2012 Ketil Malde
