@@ -31,6 +31,10 @@ The ACE alignment output format.
 
 Calculating alignments.
 
+## biophd
+
+The PHD sequence format, as output by Phred.
+
 ## blastxml
 
 Parsing the BLAST XML output format.
