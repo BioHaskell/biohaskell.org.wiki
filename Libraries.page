@@ -15,64 +15,36 @@ After some discussion, it was decided that the old monolithic "bio" library was 
 with several small libraries implementing specific functionality.  Programs using the old bio library should have their
 imports adjusted to use these instead.
 
-## biofasta
+biofasta
+  : Reading and writing (although biocore can generate Fasta-formatted ByteStrings directly) Fasta-formatted sequences.
 
-Reading and writing (although biocore can generate Fasta-formatted ByteStrings directly) Fasta-formatted sequences.
+biofastq
+  : Reading and writing (but see above) FastQ-formatted sequences.
 
-## biofastq
+bioace
+  : The ACE alignment output format.
 
-Reading and writing (but see above) FastQ-formatted sequences.
+bioalign
+  : Calculating alignments.
 
-## bioace
+biophd
+  : The PHD sequence format, as output by Phred.
 
-The ACE alignment output format.
+blastxml
+  : Parsing the BLAST XML output format.
 
-## bioalign
+[biopsl](Libraries/biopsl)
+  : A small library enabling reading and writing of PSL files, as output by e.g. BLAT.  It also contains some example programs for extracting and manipulating PSL data.
 
-Calculating alignments.
+[biosff](Libraries/biosff)
+  : Functionality for dealing with SFF files, as produced by Roche 454 and ABI Ion Torrent sequences.  Includes the flower executable, which
+    can convert SFF files into a variety of formats.
 
-## biophd
-
-The PHD sequence format, as output by Phred.
-
-## blastxml
-
-Parsing the BLAST XML output format.
-
-## [biopsl](Libraries/biopsl)
-
-A small library enabling reading and writing of PSL files, as output by e.g. BLAT.  It also contains some example programs, including
-
- * psluniq - extract the best hit for each query
- * pslfilter - extract hits based on coverage, identity, or umatched overhang.
- * pslcov - more specialized filtering on coverage.
-
-## [biosff](Libraries/biosff)
-
-Functionality for dealing with SFF files, as produced by Roche 454 and ABI Ion Torrent sequences.  Includes the flower executable, which
-can convert SFF files into a variety of formats.
+# Other libraries
 
 ## biostockholm
 
 The [biostockholm package](http://hackage.haskell.org/package/biostockholm) supports parsing and rendering of files in Stockholm 1.0 format.  These formats are used by [Pfam](http://pfam.sanger.ac.uk/) and [Rfam](http://rfam.sanger.ac.uk/) for multiple sequence alignments.  The library supports both an streaming interface that runs in constant memory and a convenient document interface that uses as much memory as the largest family in the Stockholm file.  Both interfaces are accessed using the [conduit](http://hackage.haskell.org/package/conduit) but a lazy version for the document interface is provided for one-off scripts.
-
-# [bio](/Libraries/Bio) - deprecated
-
-This library contains data types for sequences and various kinds of alignments.
-Functionality for reading and writing many different file formats.  Development is 
-driven by the needs of applications, so while large parts of the library is solid and efficient,
-other parts are less mature or feature complete.
-
-No new development will take place here, and functionality will gradually be ported from this library and rolled out as several smaller libraries, based on biocore.
-
-Releases
-: [http://hackage.haskell.org/package/bio]()
-Home page
-: [http://blog.malde.org/index.php/the-haskell-bioinformatics-library/]()
-Darcs repository
-: [http://malde.org/~ketil/biohaskell/biolib]()
-
-# Other libraries
 
 ## [Biobase](/Libraries/Biobase)
 
@@ -91,3 +63,19 @@ The [seqloc library](http://hackage.haskell.org/package/seqloc) by Nick Ingolia 
 ## samtools
 
 For reading BAM files (which are *B*inary SAM files), there is a [samtools](http://www.ingolia-lab.org/samtools-tutorial.html) library, with separate libraries providing iteratee and enumerator interfaces.  Available on [Hackage](http://hackage.haskell.org/package/samtools).
+
+# Deprecated: [bio](/Libraries/Bio)
+
+This library contains data types for sequences and various kinds of alignments.
+Functionality for reading and writing many different file formats.  Development is 
+driven by the needs of applications, so while large parts of the library is solid and efficient,
+other parts are less mature or feature complete.
+
+No new development will take place here, and functionality will gradually be ported from this library and rolled out as several smaller libraries, based on biocore.
+
+Releases
+: [http://hackage.haskell.org/package/bio]()
+Home page
+: [http://blog.malde.org/index.php/the-haskell-bioinformatics-library/]()
+Darcs repository
+: [http://malde.org/~ketil/biohaskell/biolib]()
