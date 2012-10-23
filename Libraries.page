@@ -43,7 +43,7 @@ A small library enabling reading and writing of PSL files, as output by e.g. BLA
  * pslfilter - extract hits based on coverage, identity, or umatched overhang.
  * pslcov - more specialized filtering on coverage.
 
-## biosff
+## [biosff](Libraries/biosff)
 
 Functionality for dealing with SFF files, as produced by Roche 454 and ABI Ion Torrent sequences.  Includes the flower executable, which
 can convert SFF files into a variety of formats.
