@@ -4,12 +4,38 @@ toc: no
 An important goal of the biohaskell effort is to standardize and unify libraries.  Below are the various
 libraries and their current state.
 
-# biocore
+# Core library: biocore
 
 This contains (very) basic functionality and data types intended to be shared among other libraries.
 Using it ensures that libraries are compatible, and that the same types are used to represent the same things.
 
-# [biopsl](Libraries/biopsl)
+# Libraries split off from [bio](/Libraries/Bio)
+
+After some discussion, it was decided that the old monolithic "bio" library was to be refactored into a core library,
+with several small libraries implementing specific functionality.  Programs using the old bio library should have their
+imports adjusted to use these instead.
+
+## biofasta
+
+Reading and writing (although biocore can generate Fasta-formatted ByteStrings directly) Fasta-formatted sequences.
+
+## biofastq
+
+Reading and writing (but see above) FastQ-formatted sequences.
+
+## bioace
+
+The ACE alignment output format.
+
+## bioalign
+
+Calculating alignments.
+
+## blastxml
+
+Parsing the BLAST XML output format.
+
+## [biopsl](Libraries/biopsl)
 
 A small library enabling reading and writing of PSL files, as output by e.g. BLAT.  It also contains some example programs, including
 
@@ -17,16 +43,16 @@ A small library enabling reading and writing of PSL files, as output by e.g. BLA
  * pslfilter - extract hits based on coverage, identity, or umatched overhang.
  * pslcov - more specialized filtering on coverage.
 
-# biosff
+## biosff
 
 Functionality for dealing with SFF files, as produced by Roche 454 and ABI Ion Torrent sequences.  Includes the flower executable, which
 can convert SFF files into a variety of formats.
 
-# biostockholm
+## biostockholm
 
 The [biostockholm package](http://hackage.haskell.org/package/biostockholm) supports parsing and rendering of files in Stockholm 1.0 format.  These formats are used by [Pfam](http://pfam.sanger.ac.uk/) and [Rfam](http://rfam.sanger.ac.uk/) for multiple sequence alignments.  The library supports both an streaming interface that runs in constant memory and a convenient document interface that uses as much memory as the largest family in the Stockholm file.  Both interfaces are accessed using the [conduit](http://hackage.haskell.org/package/conduit) but a lazy version for the document interface is provided for one-off scripts.
 
-# [bio](/Libraries/Bio)
+# [bio](/Libraries/Bio) - deprecated
 
 This library contains data types for sequences and various kinds of alignments.
 Functionality for reading and writing many different file formats.  Development is 
@@ -42,20 +68,22 @@ Home page
 Darcs repository
 : [http://malde.org/~ketil/biohaskell/biolib]()
 
-# [Biobase](/Libraries/Biobase)
+# Other libraries
+
+## [Biobase](/Libraries/Biobase)
 
 Work with RNA secondary structure parameter files, transform strings into highly efficient internal format and some functions for dealing with Infernal covariance models. The library will be extended with several "DataSource"s soon. This will allow users to import typical data easily.
 
 Note: the other libraries Biobase* are deprecated, their functionality is now included in Biobase.
 
-# [RNAFold](/Libraries/RNAFold)
+## [RNAFold](/Libraries/RNAFold)
 
 RNA secondary structure folding using the algorithm from the ViennaRNA 2.0 package. We only deal with 'double dangles' and no lonely pairs. (This library is for testing ghc7+vector+llvm)
 
-# SeqLoc
+## SeqLoc
 
 The [seqloc library](http://hackage.haskell.org/package/seqloc) by Nick Ingolia provides facilities for working with sequence locations, for instance to describe and manipulate genome annotations.
 
-# samtools
+## samtools
 
 For reading BAM files (which are *B*inary SAM files), there is a [samtools](http://www.ingolia-lab.org/samtools-tutorial.html) library, with separate libraries providing iteratee and enumerator interfaces.  Available on [Hackage](http://hackage.haskell.org/package/samtools).
