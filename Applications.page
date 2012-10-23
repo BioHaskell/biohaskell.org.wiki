@@ -38,6 +38,11 @@ The development version (available from the [darcs repo](http://malde.org/~ketil
 non-uniform clone coverage, adapter sequences
 (which aren't always properly clipped by the 454 pipeline), and PCR mutations.
 
+## [bamstats](http://blog.malde.org/posts/bamstats.html)
+
+BAM files contain alignments of (short) reads against a reference.  This tool helps to evaluate their quality by 
+generating various statistics and plots.
+
 ## Simple [examples](/Applications/Bio-examples)
 
 The [bio library](/Libraries/Bio) contains a set of [small programs](/Applications/Bio-examples) meant to both illustrate library usage as well as provide 
