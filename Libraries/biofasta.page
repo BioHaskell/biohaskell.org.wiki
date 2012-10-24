@@ -1,0 +1,8 @@
+---
+title: biofasta
+toc: no
+...
+
+# The biofasta library
+
+The biofasta library contains simple functionality for reading and writing fasta sequence files.
