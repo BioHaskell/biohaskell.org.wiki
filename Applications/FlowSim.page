@@ -7,8 +7,7 @@ categories: applications 454
 # FlowSim
 
 FlowSim is a suite of tools for simulating the 454 pyrosequencing process.  It is based on the characteristics of real
-454 data, and attempts to model the known aspects of the process.  This page is intended to replace the
-[previous home page](http://blog.malde.org/index.php/flowsim/) for FlowSim.
+454 data, and attempts to model the known aspects of the process.
 
 ## Installation
 
