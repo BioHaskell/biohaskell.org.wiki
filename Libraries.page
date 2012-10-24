@@ -15,19 +15,19 @@ After some discussion, it was decided that the old monolithic "bio" library was 
 with several small libraries implementing specific functionality.  Programs using the old bio library should have their
 imports adjusted to use these instead.
 
-biofasta
+[biofasta](Libraries/biofasta)
   : Reading and writing (although biocore can generate Fasta-formatted ByteStrings directly) Fasta-formatted sequences.
 
 biofastq
   : Reading and writing (but see above) FastQ-formatted sequences.
 
-bioace
+[bioace](Libraries/bioace)
   : The ACE alignment output format.
 
-bioalign
+[bioalign](Libraries/bioalign)
   : Calculating alignments.
 
-biophd
+[biophd](Libraries/biophd)
   : The PHD sequence format, as output by Phred.
 
 blastxml
