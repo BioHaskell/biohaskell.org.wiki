@@ -110,7 +110,7 @@ that removes all reads that don't start with the key sequence), and simulate pyr
 
 The first incarnation of FlowSim (which was a monolithic executable) is described in [*Balzer et al. 2010*](http://bioinformatics.oxfordjournals.org/content/26/18/i420.short), and presented at ECCB'10.  This describes the pre-0.2.6 version.
 
-A follow-up article will be presented at ISMB/ECCB 2011.
+A follow-up article was presented at ISMB/ECCB 2011 [*Balzer et al. 2011*](http://bioinformatics.oxfordjournals.org/content/27/13/i304.short)
 
 ### Links
 
