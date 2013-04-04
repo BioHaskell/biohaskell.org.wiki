@@ -1,20 +1,25 @@
 ## Optimizing transalign
 
+### Rationale
+
 I recently developed and published a method
 and implementation for more sensitive pairwise alignments.  The paper is
 [here](http://dx.plos.org/10.1371/journal.pone.0054422) and a copy 
 [here](http://malde.org/~ketil/publications/Malde2013a.pdf).
-
 I'm really happy about this method, and if nothing else, check the SCOP
 benchmark.  Although it's difficult to construct a good test case using
 more complex methods (training sets for HMMs and whatnot) I don't know
-anything that is as good as this.  We're using it for annotation of
-genes.
+anything that is as good as this.
 
 The current implementation is in Haskell, and although it works
 correctly, it is a bit slow, and more problematic, it consumes too much
 memory (so going multi-threaded, although pretty easy, won't be of any
-help).  A prospective student would either:
+help).  
+
+### Approach and goals
+
+The goal is to make this into a more practical tool by reducing resource requirements.  
+A prospective student would either:
 
 1) Optimize the Haskell program, primarily to reduce memory footprint, and secondarily to make use of multi-CPU systems.
 
