@@ -16,9 +16,9 @@ correctly, it is a bit slow, and more problematic, it consumes too much
 memory (so going multi-threaded, although pretty easy, won't be of any
 help).  A prospective student would either:
 
-1) Optimize the Haskell program
+1) Optimize the Haskell program, primarily to reduce memory footprint, and secondarily to make use of multi-CPU systems.
 
-2) Reimplement the algorithm (or parts of it) in a different language
+2) Reimplement the algorithm (or parts of it) in a different language, and achieving the same as above.
 
 Advantages of 1:
 
