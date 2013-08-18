@@ -64,6 +64,9 @@ The [seqloc library](http://hackage.haskell.org/package/seqloc) by Nick Ingolia 
 
 For reading BAM files (which are *B*inary SAM files), there is a [samtools](http://www.ingolia-lab.org/samtools-tutorial.html) library, with separate libraries providing iteratee and enumerator interfaces.  Available on [Hackage](http://hackage.haskell.org/package/samtools).
 
+## [hPDB](http://hackage.haskell.org/package/hPDB)
+
+For reading and analyzing of Protein Databank format files.
 # Deprecated: [bio](/Libraries/Bio)
 
 This library contains data types for sequences and various kinds of alignments.
