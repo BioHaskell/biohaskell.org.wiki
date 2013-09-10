@@ -43,6 +43,10 @@ non-uniform clone coverage, adapter sequences
 BAM files contain alignments of (short) reads against a reference.  This tool helps to evaluate their quality by 
 generating various statistics and plots.
 
+## Transalign
+
+[Transalign](http://blog.malde.org/posts/transitive-alignments.html) is a program to generate highly sensitive alignments (typically to some curated sequence database) by using a large intermediate database (typically NR or UniProt).  See also this [PLoS ONE article](http://www.plosone.org/article/info:doi/10.1371/journal.pone.0054422)
+
 ## Simple [examples](/Applications/Bio-examples)
 
 The [bio library](/Libraries/Bio) contains a set of [small programs](/Applications/Bio-examples) meant to both illustrate library usage as well as provide 
