@@ -98,7 +98,7 @@ If you wish to write it to a file, you can achieve this with
 ### Trimming
 
 Looking at the text output example, you'll notice a field called "Clip".  This shows the clipping information, typically the first four bases are the
-"key" (the end of the A-adapter), and then there is low quality and sometimes a B-adapter at the far end.  Flower provides two options to trim the output, either
+"key" (the end of the A-adapter), and then there is low quality and sometimes a B-adapter at the far end.  Flower provides three options to trim the output, either
 you can trim just the key:
 
     flower --trimkey input.sff [output options]
@@ -111,7 +111,7 @@ Or, as of version 0.3.7, you can trim adapters:
 
     flower -a input.sff [ouptut options]
 
-In any case, for all output formats, the part of the read that is between quality trimpoints is output as upper case, and the trimmed-away bits are output in lower case.  (I.e. trimming with -t should result in all-uppercase output).  Note that you can combine trimming with -E to remove reads where no sequence remains (also as of 0.3.7).
+In any case, for all output formats, the part of the read that is between quality trimpoints is output as upper case, and the trimmed-away bits are output in lower case.  (I.e. trimming with -t should result in all-uppercase output).  Note that you can combine trimming with -E to remove reads where no sequence remains (also as of 0.3.7).  If you want to modify the SFF file instead, [Fclip](/Applications/FClip) provides similar trimming capabilities for SFF output.
 
 ### Other formats
 
