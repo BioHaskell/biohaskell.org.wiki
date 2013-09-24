@@ -107,7 +107,11 @@ Or you can trim both ends:
 
     flower -t input.sff [output options]
 
-In any case, for all output formats, the part of the read that is between trimpoints is output as upper case, and the trimmed-away bits are output in lower case.
+Or, as of version 0.3.7, you can trim adapters:
+
+    flower -a input.sff [ouptut options]
+
+In any case, for all output formats, the part of the read that is between quality trimpoints is output as upper case, and the trimmed-away bits are output in lower case.  (I.e. trimming with -t should result in all-uppercase output).  Note that you can combine trimming with -E to remove reads where no sequence remains (also as of 0.3.7).
 
 ### Other formats
 
