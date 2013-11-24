@@ -11,8 +11,6 @@ There is a [Bioinformatics](http://hackage.haskell.org/packages/archive/pkg-list
 
 If you want to participate in the [community](Community), there is a mailing list, but the mailman server is currently not operational. Please contact [Ketil](mailto:ketil@malde.org) to be added to the list.
 
-During the hackathon in Vienna we decided to split our libraries into smaller packages that are more user-friendly. Take a look here: [LibrarySplit](http://www.biohaskell.org/LibrarySplit) or here: [bio split](http://blog.malde.org/index.php/2011/07/16/project-vienna/). Some more-or-less thought-out comments on iteratees [here](iteratees).
-
 # What is Haskell?
 
 [Haskell](http://haskell.org) is a modern, functional programming language with an advanced type system and non-strict semantics.  If you are used to programming in imperative languages, you will find Haskell offers very different approaches to developing software.  Try it!
