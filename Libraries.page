@@ -66,18 +66,18 @@ Work with RNA secondary structure parameter files, transform strings into highly
 
 *Note: the other libraries Biobase* are deprecated, their functionality is now included in Biobase.*
 
-**BiobaseDotP**
+**[BiobaseDotP](http://hackage.haskell.org/package/BiobaseDotP)**
 
 - import/export secondary structures based on some form of the Vienna dot-bracket notation (((...(((...)))..)))
 - import/export extended secondary structures as used by RNAwolf
 
-**BiobaseFR3D**
+**[BiobaseFR3D](http://hackage.haskell.org/package/BiobaseFR3D)**
 
 - FR3D contains *already parsed* PDB RNA structures
 - this library extracts basepairs and sequence from FR3D data
 - including complete directories full of entries
 
-**BiobaseInfernal**
+**[BiobaseInfernal](http://hackage.haskell.org/package/BiobaseInfernal)**
 
 - verbose hits
 - tabulated hits
@@ -85,28 +85,40 @@ Work with RNA secondary structure parameter files, transform strings into highly
 - covariance models
 - currently being converted to *iteratee*
 
-**BiobaseMAF**
+**[BiobaseMAF](http://hackage.haskell.org/package/BiobaseMAF)**
 
 - reading of MAF files
 - based on *iteratee*
 
-**BiobaseTrainingData**
+**[BiobaseTrainingData](http://hackage.haskell.org/package/BiobaseTrainingData)**
 
 - *TrainingData* to be used for training RNAwolf
 - imports from FR3D and DotP
 - exports trainingdata elements
 - imports trainingdata
 
-**BiobaseTurner**
+**[BiobaseTurner](http://hackage.haskell.org/package/BiobaseTurner)**
 
 - import Turner 2004 energy parameter files
 
-**BiobaseXNA**
+**[BiobaseXNA](http://hackage.haskell.org/package/BiobaseXNA)**
 
 - rna primary and secondary structure
 - tree-based representations
 - some datasources reading and writing dot-bracket and similar notations (e.g. rnastrand data)
 - named -xna instead to support both -dna and -rna. The internals are a bit rough, but since this is targeting high-performance stuff, it is ok
+
+**[BiobaseVienna](http://hackage.haskell.org/package/BiobaseVienna)**
+
+- Importer and Exporter for Vienna energy files. Allows converting Turner parameter files to Vienna parameter files.
+
+**[BiobaseTypes](http://hackage.haskell.org/package/BiobaseTypes)**
+
+- Provides an algebraic ring class and instances for Gibbs free energy, partition function probabilities, and scores. Conversion between different entities is provided by a convert function. All entities are ready for the vector library.
+
+**[BiobaseFasta](http://hackage.haskell.org/package/BiobaseFasta)**
+
+- Enumeratees for FASTA-handling and convenience functions. In a typical application, the user should write an enumeratee to extract information to allow for efficient low-memory handling of queries.
 
 ## Folding
 
@@ -115,12 +127,12 @@ Work with RNA secondary structure parameter files, transform strings into highly
 - vienna rnafold v2.0
 - im- and exporting of turner and vienna tables
 
-### MC-Fold-DP
+### [MC-Fold-DP](http://hackage.haskell.org/package/MC-Fold-DP)
 
 - asymptotically fast reimplementation of mc-fold (parisien, major, 2008)
 - importing of mcfold-db
 
-### RNAwolf
+### [RNAwolf](http://hackage.haskell.org/package/RNAwolf)
 
 - extended rna secondary structure folding
 - version 0.3 includes full stacking
