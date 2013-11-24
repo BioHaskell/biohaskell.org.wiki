@@ -4,7 +4,7 @@ toc: no
 ...
 # Welcome to Biohaskell!
 
-Here you'll find information on using the [Haskell](http://haskell.org/) programming language to solve bioinformatics problems.
+Here you can find information on using the [Haskell](http://haskell.org/) programming language to solve bioinformatics problems.
 
 
 There is a [Bioinformatics](http://hackage.haskell.org/packages/archive/pkg-list.html#cat:bioinformatics) section on HackageDB, containing various bioinformatics [programs](Applications) and [libraries](Libraries) written in Haskell.
