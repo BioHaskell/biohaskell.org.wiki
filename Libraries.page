@@ -13,6 +13,12 @@ Using it ensures that libraries are compatible, and that the same types are used
 
 # Sequences
 
+## Sequence search
+
+### [blastHTTP](Libraries/blastHTTP)
+
+  Searches for a provided nucleotide or protein sequence with the NCBI Blast REST service and returns a blast result in xml format as BlastResult datatype.
+
 ## Sequence format parsers
 
 ### [biofasta](Libraries/biofasta)
