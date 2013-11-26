@@ -19,6 +19,9 @@ Using it ensures that libraries are compatible, and that the same types are used
 
   Searches for a provided nucleotide or protein sequence with the NCBI Blast REST service and returns a blast result in xml format as BlastResult datatype.
 
+### [blastxml](http://hackage.haskell.org/package/blastxml)
+  Parsing the BLAST XML output format.
+
 ## Motif search
 
 ### [memexml](Libraries/memexml)
@@ -44,9 +47,6 @@ executable, which can convert SFF files into a variety of formats.
 
 ### [biophd](Libraries/biophd)
   The PHD sequence format, as output by Phred.
-
-### [blastxml](http://hackage.haskell.org/package/blastxml)
-  Parsing the BLAST XML output format.
 
 ### [biopsl](Libraries/biopsl)
   A small library enabling reading and writing of PSL files, as output by e.g. BLAT.  It also contains some example programs for extracting and manipulating PSL data.
