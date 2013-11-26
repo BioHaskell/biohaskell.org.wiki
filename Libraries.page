@@ -13,18 +13,22 @@ Using it ensures that libraries are compatible, and that the same types are used
 
 # Sequences
 
-## Sequence search
+## Search
 
-### [blastHTTP](Libraries/blastHTTP)
+### Sequence search
 
-  Searches for a provided nucleotide or protein sequence with the NCBI Blast REST service and returns a blast result in xml format as BlastResult datatype.
+#### [blastHTTP](Libraries/blastHTTP)
 
-### [blastxml](http://hackage.haskell.org/package/blastxml)
-  Parsing the BLAST XML output format.
-
+<<<<<<< edited
+  Searches for a provided nucleotide or protein sequence with the NCBI Blast REST service and returns a blast result in xml format as [BlastResult](http://hackage.haskell.org/package/blastxml-0.3/docs/Bio-BlastData.html) datatype.
 ## Motif search
 
-### [memexml](Libraries/memexml)
+#### [blastxml](http://hackage.haskell.org/package/blastxml)
+  Parsing the BLAST XML output format.
+
+### Motif search
+
+#### [memexml](Libraries/memexml)
 
   Parse Multiple EM for Motif Elicitation (MEME) XML output.
 
