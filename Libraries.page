@@ -19,9 +19,8 @@ Using it ensures that libraries are compatible, and that the same types are used
 
 #### [blastHTTP](Libraries/blastHTTP)
 
-<<<<<<< edited
+
   Searches for a provided nucleotide or protein sequence with the NCBI Blast REST service and returns a blast result in xml format as [BlastResult](http://hackage.haskell.org/package/blastxml-0.3/docs/Bio-BlastData.html) datatype.
-## Motif search
 
 #### [blastxml](http://hackage.haskell.org/package/blastxml)
   Parsing the BLAST XML output format.
