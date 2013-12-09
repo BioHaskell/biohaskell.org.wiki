@@ -13,24 +13,6 @@ Using it ensures that libraries are compatible, and that the same types are used
 
 # Sequences
 
-## Search
-
-### Sequence search
-
-#### [blastHTTP](Libraries/blastHTTP)
-
-
-  Searches for a provided nucleotide or protein sequence with the NCBI Blast REST service and returns a blast result in xml format as [BlastResult](http://hackage.haskell.org/package/blastxml-0.3/docs/Bio-BlastData.html) datatype.
-
-#### [blastxml](http://hackage.haskell.org/package/blastxml)
-  Parsing the BLAST XML output format.
-
-### Motif search
-
-#### [memexml](Libraries/memexml)
-
-  Parse Multiple EM for Motif Elicitation (MEME) XML output.
-
 ## Sequence format parsers
 
 ### [biofasta](Libraries/biofasta)
@@ -44,6 +26,13 @@ Using it ensures that libraries are compatible, and that the same types are used
 executable, which can convert SFF files into a variety of formats.
 
 ## Alignment format parsers
+
+### [blastxml](http://hackage.haskell.org/package/blastxml)
+  Parsing the BLAST XML output format.
+
+### [memexml](Libraries/memexml)
+
+  Parse Multiple EM for Motif Elicitation (MEME) XML output.
 
 ### [bioace](Libraries/bioace)
   The ACE alignment output format.
@@ -70,6 +59,10 @@ For reading BAM files (which are *B*inary SAM files), there is a [samtools](http
 
 ### [bioalign](Libraries/bioalign)
   Calculating alignments.
+
+### [blastHTTP](Libraries/blastHTTP)
+
+  Searches for a provided nucleotide or protein sequence with the NCBI Blast REST service and returns a blast result in xml format as [BlastResult](http://hackage.haskell.org/package/blastxml-0.3/docs/Bio-BlastData.html) datatype.
 
 # RNA secondary structure
 
