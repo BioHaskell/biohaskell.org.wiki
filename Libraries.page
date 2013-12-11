@@ -6,7 +6,9 @@ libraries and their current state.
 
 # General
 
-## Shared definitions library: [biocore](http://hackage.haskell.org/package/biocore)
+## Shared definitions library: [biocore](/Libraries/biocore)
+
+[biocore on hackage](http://hackage.haskell.org/package/biocore)
 
 This contains (very) basic functionality and data types intended to be shared among other libraries.
 Using it ensures that libraries are compatible, and that the same types are used to represent the same things.
