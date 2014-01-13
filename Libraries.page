@@ -1,5 +1,4 @@
 ---
-toc: no
 ...
 An important goal of the BioHaskell effort is to organize libraries.  Below is the list of the various
 libraries and their current state.
@@ -165,6 +164,15 @@ Parsing STAR* format files from [Biological Nuclear Magnetic Resonance Databank]
 ## [hTalos](http://hackage.haskell.org/package/hTalos)
 
 Parsing output of TALOS+ program for predicting protein backbone torsion angles from chemical shifts.
+
+# Diagnostics
+
+## [Hemokit](https://github.com/nh2/hemokit) is a library and tool suite for the Emotiv Epoc EEG.
+
+An electroencephalograph is a device to measures brain activity on the head
+skin. The library is the Haskell port of the [Emokit](https://github.com/qdot/emokit) project, but at the time of
+writing seems to be more stable and comes with versatile
+non-Haskell-programmer tools.
 
 # *Deprecated: [bio](/Libraries/Bio)*
 
