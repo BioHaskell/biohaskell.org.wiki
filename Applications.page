@@ -43,9 +43,13 @@ non-uniform clone coverage, adapter sequences
 BAM files contain alignments of (short) reads against a reference.  This tool helps to evaluate their quality by 
 generating various statistics and plots.
 
-## Transalign
+## transalign - more sensitive pairwise alignment
 
 [Transalign](http://blog.malde.org/posts/transitive-alignments.html) is a program to generate highly sensitive alignments (typically to some curated sequence database) by using a large intermediate database (typically NR or UniProt).  See also this [PLoS ONE article](http://www.plosone.org/article/info:doi/10.1371/journal.pone.0054422)
+
+## kmc - a k-mer counter
+
+[kmc](/Applications/kmc) is a k-mer counter, it reads nucleotide sequences in Fasta or FastQ format to generate an index, and can then extract various information from this.
 
 ## Simple [examples](/Applications/Bio-examples)
 
