@@ -7,6 +7,8 @@ toc: no
 
 kmc is a program that reads input sequences in Fasta or FastQ format, and builds a k-mer index.  Currently, k-mers are counted together with their reverse complement, this is usually what you want.
 
+In contrast to most other tools of its kind, kmc uses Judy arrays to store k-mers instead of hash tables.  In practice, this doesn't matter a whole lot, but I think in many cases, kmc may use less memory.
+
 ## Basic functionality
 
 Currently, kmc has much of the same functionality as similar tools like Khmer or jellyfish.  It is about one third of the speed of jellyfish (which I believe is about the fastest in its class).  It does have some advantages though, the index is smaller than the one produced by jellyfish, and you don't have to go through the extra step of merging the index files afterwards.  Also, kmc supports writing to and reading from standard output, so if you just want a quick histogram, you can pipe 'kmc count' directly into 'kmc hist', avoiding the need for writing the index to disk.
