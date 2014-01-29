@@ -1,0 +1,28 @@
+---
+title: kmc
+toc: no
+...
+
+## Counting k-mers
+
+kmc is a program that reads input sequences in Fasta or FastQ format, and builds a k-mer index.  Currently, k-mers are counted together with their reverse complement, this is usually what you want.
+
+## Basic functionality
+
+Currently, kmc has much of the same functionality as similar tools like Khmer or jellyfish.  It is about one third of the speed of jellyfish (which I believe is about the fastest in its class).  It does have some advantages though, the index is smaller than the one produced by jellyfish, and you don't have to go through the extra step of merging the index files afterwards.  Also, kmc supports writing to and reading from standard output, so if you just want a quick histogram, you can pipe 'kmc count' directly into 'kmc hist', avoiding the need for writing the index to disk.
+
+## Usage
+
+The --help option is guaranteed to give you more detailed and accurate and up-to-date information, but here's a quick overview:
+
+- kmc count - builds the k-mer index
+
+- kmc dump - dump k-mers and associated counts
+
+- kmc hist - output a histogram of frequencies and the number of k-mers with this frequency
+
+- kmc corr - produce correlations and regression parameters between k-mer indices
+
+## Get it
+
+...from the darcs repository at [http://malde.org/~ketil/biohaskell/kmc]().
