@@ -18,6 +18,8 @@ help).
 
 ### Approach and goals
 
+2014 Update: We now have a library in Haskell to use NCBI's BLAST web service directly. So an option is to combine these, creating a tool that given an input sequence will run BLAST and output the transitive alignments.
+
 The goal is to make this into a more practical tool by reducing resource requirements.  
 A prospective student would either:
 
