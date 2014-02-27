@@ -1,57 +1,23 @@
-## Optimizing transalign
+# About
 
-### Rationale
+Google summer of code (GSOC) is an initiative where Google sponsors (i.e. pays a salary) to 
+students in order for them to work on open source projects.  Projects also need a mentor, who
+will support, guide and assist the student.  The mentor gets a T-shirt and some work done.
 
-I recently developed and published a method
-and implementation for more sensitive pairwise alignments.  The paper is
-[here](http://dx.plos.org/10.1371/journal.pone.0054422) and a copy 
-[here](http://malde.org/~ketil/publications/Malde2013a.pdf).
-I'm really happy about this method, and if nothing else, check the SCOP
-benchmark.  Although it's difficult to construct a good test case using
-more complex methods (training sets for HMMs and whatnot) I don't know
-anything that is as good as this.
+If you Google GSOC, please edit this page to include relevant links.
 
-The current implementation is in Haskell, and although it works
-correctly, it is a bit slow, and more problematic, it consumes too much
-memory (so going multi-threaded, although pretty easy, won't be of any
-help).  
+# Participation
 
-### Approach and goals
+If you would like to participate as a mentor, please write a brief project proposal as a separate wiki page in the GSOC/ directory,
+and link to it below.  Don't forget to include a means of contacting you.
 
-2014 Update: We now have a library in Haskell to use NCBI's BLAST web service directly. So an option is to combine these, creating a tool that given an input sequence will run BLAST and output the transitive alignments.
+If you would like to participate as a student, please look over the project list, and contact prospective mentors.  If you think
+you have a great project proposal, you can also consider doing a writeup on the wiki and ask for mentors.
 
-The goal is to make this into a more practical tool by reducing resource requirements.  
-A prospective student would either:
+Everybody is of course welcome to discuss this on the biohaskell mailing list.
 
-1) Optimize the Haskell program, primarily to reduce memory footprint, and secondarily to make use of multi-CPU systems.
+# Possible projects
 
-2) Reimplement the algorithm (or parts of it) in a different language, and achieving the same as above.
+* [GSOC/transalign]()
+* [GSOC/transalignws]()
 
-Advantages of 1:
-
-* Already have a working program, and the type system makes it easy to
-refactor without introducing errors.
-* Haskell supports lots of good multi-threading programming models (like
-STM)
-* I know Haskell pretty well, and will be hopefully be able to mentor.
-
-Disadvantages:
-
-* Haskell has some good debugging tools, but they tend to work really
-  poorly for large memory (i.e. it takes a long time to generate
-  profiles)
-* Needs somebody with a bit (or a lot) of experience optimizing Haskell,
-  and good knowledge of high-perf libraries (like vector)
-
-Advantages of 2:
-
-* Easier to get a student with adequate skills.
-* More predictable performance models in other languages.
-* Easier to compile and install for many users.
-
-Disadvantages:
-
-* Ideally, should know enough Haskell to read and understand the code.
-* Likely needs a co-mentor with knowledge of the language in question.
-
-Please contact me at <ketil@malde.org> with any questions!
