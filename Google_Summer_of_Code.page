@@ -6,6 +6,12 @@ will support, guide and assist the student.  The mentor gets a T-shirt and some 
 
 If you Google GSOC, please edit this page to include relevant links.
 
+# Sponsoring organizations
+
+Each project must be under the umbrella of a sponsored organization.  Likely candidates for us
+are haskell.org and OBF.  Haskell.org likes libraries and language support of general interest,
+OBF supports more the bioinformatics side of things, and includes the bio* language communities.
+
 # Participation
 
 If you would like to participate as a mentor, please write a brief project proposal as a separate wiki page in the GSOC/ directory,
