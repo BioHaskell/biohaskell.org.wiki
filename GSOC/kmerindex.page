@@ -4,11 +4,12 @@
 * Umbrella: haskell.org
 
 I am currently working on a program that counts k-mers (and does various analyses on the result).
-Currently, I am using a Judy array to store the k-mers, and while this is fairly fast and easy, it
-has a couple of drawbacks, including
+Currently, I am using a Judy array to store the k-mers, and while this is an order of magnitude more compact than other
+Haskell data structures - and thus also fast - it
+has a couple of drawbacks.  It lives in IO, which I think is an okay compromise, but it also:
 
-* it is limited to k<=32
-* it is single threaded
+* is limited to k<=32
+* is single threaded
 
 # Approach
 
@@ -19,6 +20,7 @@ Judy array, and the value is a pointer to a hash table storing the hased n-mer a
 
 # Strenghts
 
-This would basically be a multi-threaded, compact, and fast fininte map implementation, storing arbitrary - or at least fairly
+Although I need it to store k-mers, the resulting data structure is by no means limited to this purpose.
+It would basically be a multi-threaded, compact, and fast finite map implementation, storing arbitrary - or at least fairly
 long integer keys and fixed-size values.  Since this would be a useful addition to Haskell in general, and not only this application,
 I think it might work as a haskell.org project.
