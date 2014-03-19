@@ -13,6 +13,9 @@ cabal install <program>
 
 should Just Work.  For more information, see [this page](Installation).
 
+## Binary packages
+
+Some packages are made available as Debian .deb packages.  They may work on Ubuntu and other Debian-derived systems as well. They are probably not quite up to date, but if they work, probably less hassle.  They can be found at [http://malde.org/~ketil/debian]().
 # List of Applications
 
 ## A50
