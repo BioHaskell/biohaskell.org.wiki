@@ -13,7 +13,7 @@ This page serves as a blog during the time of the GSoC to document my work on th
 
 The transalign project can be seen [here](/GSOC/transalign)
 
-##Detailed Description
+##Description
 
 
 ##Aim
@@ -75,3 +75,7 @@ If there is time left, I will think about how to make transalign available as an
 The transalign paper is [here](http://dx.plos.org/10.1371/journal.pone.0054422)
 
 ##Haskell
+
+[Learn you a Haskell for great good!](http://learnyouahaskell.com/)  
+[Real World Haskell](http://book.realworldhaskell.org/)  
+[Hoogle](http://www.haskell.org/hoogle/)
