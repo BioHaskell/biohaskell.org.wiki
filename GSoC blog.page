@@ -3,14 +3,15 @@ title: GSoC 2014 - Transalign
 toc: yes
 ...
 
-bla
-
-[Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2014)  
-[Open Bioinformatics Foundation](http://www.open-bio.org/wiki/Main_Page)
+The [Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2014) is a great opportunity for students to work on an own project and at the same time get a deeper insight in the Open Source community. The students gain new experiences not only while programming but also while working together with people from all over the world, since the Open Source community has a lot of members from different places and countries. I like this idea and the way of thinking and so, I decided to participate and to write a proposal.  
+I decided to write the proposal for the transalign project mentored by Ketil Malde with the [Open Bioinformatics Foundation](http://www.open-bio.org/wiki/Main_Page) as the mentoring organization.   
+This page serves as a blog during the time of the GSoC to document my work on the project. In the following sections I describe the project with its related work and the aim I want to reach. Then I describe the project plan. Therefore I copied the timeline I wrote in my proposal and I will write a weekly post which includes information about what I did in the last week and what I plan to do in the following week.  
 
 #The Project
 
 The transalign project can be seen [here](/GSOC/transalign)
+
+
 
 ##Aim
 Analysing the transalign program on performance and space consumption and improve both by converting the program in high-performance Haskell code. Depending on the time, I will discuss the possibilities on how to make transalign available as a web service.
@@ -18,6 +19,10 @@ Analysing the transalign program on performance and space consumption and improv
 ##Paper
 
 The paper is [here](http://dx.plos.org/10.1371/journal.pone.0054422)
+
+##The Student
+
+My name is Sarah Berkemer and I am a Master student in Bioinformatics. Therefore, I am interested to contribute to the OBF by providing Open Source bioinformatics programs. Additionally I like the idea of functional programming, especially Haskell since I plan to use Haskell during my Master thesis, too.
 
 #Project Plan
 
