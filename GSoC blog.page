@@ -5,21 +5,59 @@ toc: yes
 
 bla
 
-[Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2014)
+[Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2014)  
 [Open Bioinformatics Foundation](http://www.open-bio.org/wiki/Main_Page)
 
 #The project
 
 The transalign project can be seen [here](/GSOC/transalign)
 
+##Aim
+Analysing the transalign program on performance and space consumption and improve both by converting the program in high-performance Haskell code. Depending on the time, I will discuss the possibilities on how to make transalign available as a web service.
+
 ##Paper
 
 The paper is [here](http://dx.plos.org/10.1371/journal.pone.0054422)
 
-##Project Plan
+#Project Plan
 
-#Timeline
+In my proposal I wrote a detailed timeline about what I plan to do during the weeks of GSoC. This timeline can be seen in the next subsection. During the GSoC I continue writing the *Work in Progress* subsection. Each week I will write some sentences about what I did the last week and what I plan to do the next week.
 
-##Proposal
+##Proposal timeline
+
+*Before starting - from now on up to 19th May:* Reading and working with the code, deepening my knowledge about transalign.  
+After reading the paper and learning about the project in theory, it is important to use the program as proposed to see how it works in practice. To get to know how the program works internally, playing around with the code is an important part and will give deeper insights in the way of coding in detail.
+ 
+
+*1st and 2nd week - 19th May to 2nd June:* Time and space profiling, get a deeper insight in time and space usage of the program.  
+ GHC provides flags which can be used for the time and space profiling. Apparently, the flags won't affect the code since they are directly read by the Haskell runtime system. When using flags and enabling the statistics reporting, the results include statistics about performance and space usage of the program, e.g. time spent for garbage collection or the amount of allocation space used. As some concluding facts, the productivity of the program is given. At the end of this two weeks, I plan to have a complete analysis of the program's time and space profiling statistics.
+
+*Milestone 1:* Have a complete analysis of the program's time and space profiling statistics.
+
+
+*3rd and 4th week - 2nd June to 16th June:* Strict and lazy evaluation, usage of vector library and ADPfusion.
+Analysis of the code in order to find the parts which can be improved regarding running time and needed space. When those parts are found, I will start converting the code to high-performance Haskell by using and including the vector library and the ADPfusion library. Depending on the time I need, I can start to think about a way to parallelize the program using the repa package.
+
+*Milestone 2:* Vector library and ADPfusion included.
+
+
+*5th week - 16th June to 23rd June:* Do another profiling to see improvements before the midterm evaluation.
+To see some improvements before the midterm evaluation, do another profiling to compare it to the first statistics. At the same time, continue working on the parallelization.
+
+*Milestone 3:* Have another profiling statistic, which shows improvements.
+
+
+*6th and 7th week - 23rd June to 7th August:* Further improvements, parallelization and if there is time left, starting to write a web application.  
+After the completion of the parallelization, a third profiling will be done. Depending on the profiling results and remaining time, I will focus on further improvements.
+
+If there is time left, I will think about how to make transalign available as an easy accessible web service. This includes getting information about the server system, planning how to program the interface between the transalign program and the web front-end and how to build the web front-end itsself.
+
+*Milestone 4:* Have a parallelization of the program and a plan (and possibly more details and some code) for a web application.
+
+
+*Last weeks - 7th August to 18th August:* One week for unpredictable problems and one week for documentation as suggested in the GSoC timeline.
+
+*Milestone 5:* Have a complete documentation and possibly a web application.
+
 
 ##Work in Progress
