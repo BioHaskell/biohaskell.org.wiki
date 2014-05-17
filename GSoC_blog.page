@@ -17,10 +17,10 @@ The program is written in Haskell, a functional programming language, which is a
 The wiki page for the transalign project can be seen [here](/GSOC/transalign) and the corresponding paper can be found [here](http://dx.plos.org/10.1371/journal.pone.0054422).
 
 ##Description
-
+Transalign is a new approach to find homologous sequences for a given query sequence using pairwise alignments. To combine the advantages of using a large database with the use of a small but curated one, the query sequence is aligned in two steps: First, the query sequence (A) is aligned against a large intermediate database (B) unsing blastx. As a second step blastp is used to align the large intermediate database (B) with a small but curated database (C). Transalign then uses the resulting alignments as an input. Then, it searches for the sequences in the intermediate database which can be found in both alignments. Based on those parts an alignment between the query sequence (A) and the small database (C) can be found.
 
 ##Aim
-Analysing the transalign program on performance and space consumption and improve both by converting the program in high-performance Haskell code. Depending on the time, I will discuss the possibilities on how to make transalign available as a web service.
+Analyzing the transalign program on performance and space consumption and improve both by converting the program in high-performance Haskell code. Depending on the time, I will discuss the possibilities on how to make transalign available as a web service.
 
 
 ##The Student :)
