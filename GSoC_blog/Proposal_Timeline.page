@@ -1,7 +1,12 @@
 ---
 title: Proposal Timeline
-toc: yes
+toc: no
 ...
+
+<div style="width:100; font-size:80%; text-align:center; float: right;"><img  style="float: right" src="http://s3.amazonaws.com/lyah/bomb.png" alt="alternate text" width="width" height="height" style="padding-bottom: 1.0em;" />
+   
+(source: http://learnyouahaskell.com)
+</div>
 
 The application for the Google Summer of Code should also contain a timeline to show what work is planned to be done in which week and timespan. Here is the timeline I wrote in the proposal.
 
