@@ -33,6 +33,8 @@ In my proposal I wrote a detailed timeline about what I plan to do during the we
 
 ##Proposal Timeline
 
+The timeline I wrote in my proposal can be seen [here](/GSoC_blog/Proposal_Timeline)
+
 **Before starting - from now on up to 19th May:** Reading and working with the code, deepening my knowledge about transalign.  
 After reading the paper and learning about the project in theory, it is important to use the program as proposed to see how it works in practice. To get to know how the program works internally, playing around with the code is an important part and will give deeper insights in the way of coding in detail.
  
@@ -70,7 +72,10 @@ Milestone 5: Have a complete documentation and possibly a web application.
 
 ##Work in Progress
 
-**Community Bonding Period**
+In this subsection I plan to do a (bi-)weekly post to let you know what I did the last week(s) and what I plan to do in the following week(s).  
+
+- [Community Bonding Period](/GSoC_blog/Community_Bonding_Period)  
+- [First and second week](/GSoC_blog/First_Week)
 
 #References
 
