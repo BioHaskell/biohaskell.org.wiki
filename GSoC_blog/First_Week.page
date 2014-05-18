@@ -23,7 +23,7 @@ In my original timeline, this is the milestone for the first two weeks:
 
 ##Work To Do
 
-Analysis of time and space consumption of the program (profiling) to see which parts of the code need the most time and memory. When those parts will be found, think about a possibility to change the code in a way that the time and space consumption will be improved.
+Analysis of time and space consumption of the program (Profiling) to see which parts of the code need the most time and memory. When those parts will be found, think about a possibility to change the code in a way that the time and space consumption will be improved.
 
 ##Work Done
 
@@ -39,4 +39,6 @@ Analysis of time and space consumption of the program (profiling) to see which p
 
 #References
 
+[Profiling](http://book.realworldhaskell.org/read/profiling-and-optimization.html)
+  
 [Back](/GSoC_blog) to main page.
