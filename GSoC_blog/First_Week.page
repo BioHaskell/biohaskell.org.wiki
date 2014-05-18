@@ -1,0 +1,42 @@
+---
+title: GSoC blog - First and Second Week
+toc: yes
+...
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: right;">
+<img  style="float: right" src="http://s3.amazonaws.com/lyah/pirateship.png" alt="alternate text" width="250" height="250" style="padding-bottom: 1.0em;" />
+  
+(source: http://learnyouahaskell.com)
+</div>
+
+</figure>
+
+19th of May: official start of Google Summer of Code!
+
+Hey ho, lets go!
+
+#First Week
+
+In my original timeline, this is the milestone for the first two weeks:  
+*Milestone 1: Have a complete analysis of the program’s time and space profiling statistics.*
+
+##Work To Do
+
+Analysis of time and space consumption of the program (profiling) to see which parts of the code need the most time and memory. When those parts will be found, think about a possibility to change the code in a way that the time and space consumption will be improved.
+
+##Work Done
+
+
+
+#Second Week
+
+##Work To Do
+
+
+##Work Done
+
+
+#References
+
+[Back](/GSoC_blog) to main page.
