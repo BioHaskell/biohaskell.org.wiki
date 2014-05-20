@@ -7,7 +7,8 @@ toc: yes
 <div style="width:100; font-size:80%; text-align:center; float: right;"><img  style="float: right" src="http://s3.amazonaws.com/lyah/sun.png" alt="alternate text" width="width" height="height" style="padding-bottom: 1.0em;" />
   
 Summer is coming!  
-(source:http://learnyouahaskell.com)
+(source:http://learnyouahaskell.com,  
+cc Miran Lipovača)
 </div>
 
 The [Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2014) is a great opportunity for students to work on an own project and at the same time get a deeper insight in the Open Source community. The students gain new experiences not only while programming but also while working together with people from all over the world, since the Open Source community has a lot of members from different places and countries. I like this idea and the way of thinking and so, I decided to participate and to write a proposal.  
@@ -28,7 +29,8 @@ The wiki page for the transalign project can be seen [here](/GSOC/transalign) an
 <div style="width:100; font-size:50%; text-align:center; float: left;"><img  style="float: right" src="http://s3.amazonaws.com/lyah/present.png" alt="alternate text" width="60%" height="70%" style="padding-bottom: 1.0em;" />
   
 (source:  
-http://learnyouahaskell.com)
+http://learnyouahaskell.com,  
+cc Miran Lipovača)
 </div>
 
 Transalign is a new approach to find homologous sequences for a given query sequence using pairwise alignments. To combine the advantages of using a large database with the use of a small but curated one, the query sequence is aligned in two steps: First, the query sequence *Q* is aligned against a large intermediate database *B* using *blastx*. As a second step *blastp* is used to align the large intermediate database *B* with a small but curated database, the target database *T*. Transalign then uses the resulting alignments as an input. Then, it searches for the sequences in the intermediate database which can be found in both alignments. Based on those parts an alignment between the query sequence *Q* and the target database *T* can be found. In this way, a higher sensitivity can be reached when aligning against the target database.
@@ -56,7 +58,8 @@ The timeline I wrote in my proposal can be seen [here](/GSoC_blog/Proposal_Timel
 
 <div style="width:50; font-size:60%; text-align:center; float: right;"><img  style="float: right" src="http://s3.amazonaws.com/lyah/making_modules.png" alt="alternate text" width="width" height="height" style="padding-bottom: 1.0em;" />
     
-(source:http://learnyouahaskell.com)
+(source:http://learnyouahaskell.com,  
+cc Miran Lipovača)
 </div>
 
 In this subsection I plan to do a (bi-)weekly post to let you know what I did the last week(s) and what I plan to do in the following week(s). This might differ from the timeline I originally wrote. ;)
