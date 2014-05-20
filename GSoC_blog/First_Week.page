@@ -7,7 +7,8 @@ toc: yes
 <div style="width:50; font-size:60%; text-align:center; float: right;">
 <img  style="float: right" src="http://s3.amazonaws.com/lyah/pirateship.png" alt="alternate text" width="250" height="250" style="padding-bottom: 1.0em;" />
   
-(source: http://learnyouahaskell.com)
+(source: http://learnyouahaskell.com,  
+cc Miran Lipovača)
 </div>
 
 </figure>
