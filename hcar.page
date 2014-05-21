@@ -25,4 +25,8 @@ Currently, libraries are available for sequence related problems and (Ketil, ...
 
 BioHaskell now contains a fledgling collection of libraries for structural analysis of biomolecules. hPDB is a parallel parser of Protein DataBank file format, which parses the largest structures faster than single-threaded Python code, and faster than parallel BioJava parser. It uses an octree data structure for fast querying of atom positions and contacts, and |Iterable| class to allow for iteration over deeply contained objects within hierarchical collections. The author of the library, Michal J. Gajda plans to soon release other libraries for processing biomolecular data, in particular parseSTAR for parsing STAR* format used for BMRB database of nuclear magnetic resonance data, and hDat library for processing small-angle scattering data.
 
-Specialized algorithms for the design of RNA sequences given structural constraints are available in the RNAdesign package. Highly specialized alignment algorithms for both, computational biology and linguistics, can be easily constructed with the FormalGrammars and GrammarProducts packages described in Sec. 7.3.3. The DnaProteinAlignment package provides a showcase, allowing for the correct alignment of amino acid sequences to genomes in the case of massive transcriptional editing.
+~~Specialized~~ Algorithms for the design of RNA sequences given structural constraints are available in the RNAdesign package. Highly specialized alignment algorithms for both, computational biology and linguistics, can be easily constructed with the FormalGrammars and GrammarProducts packages described in Sec. 7.3.3. The DnaProteinAlignment package provides a showcase, allowing for the correct alignment of amino acid sequences to genomes in the case of massive transcriptional editing.
+
+[do not copy to hcar:
+- Killed first word.
+]
