@@ -30,32 +30,50 @@ Analysis of time and space consumption of the program (Profiling) to see which p
 
 I did some profiling runs to see the productivity of the program, the time spend for garbage collection and allocation rate. Additionally, a detailed profiling run shows these information for each of the methods separately. Here, you can see a summary of the results.
 
-(results)
-    1,184,379,787,200 bytes allocated in the heap
-    1,511,953,117,152 bytes copied during GC
-      23,170,694,040 bytes maximum residency (65 sample(s))
-         467,639,960 bytes maximum slop
-               65487 MB total memory in use (0 MB lost due to fragmentation)
-    
-                                        Tot time (elapsed)  Avg pause  Max pause
-      Gen  0     2287736 colls,     0 par   818.75s   861.21s     0.0004s    0.0191s
-      Gen  1        65 colls,     0 par   351.06s   468.35s     7.2054s    30.7492s
-``
-  INIT    time    0.00s  (  0.00s elapsed)
-  MUT     time  699.10s  (729.01s elapsed)
-  GC      time  1169.81s  (1329.56s elapsed)
-  RP      time    0.00s  (  0.00s elapsed)
-  PROF    time    0.00s  (  0.00s elapsed)
-  EXIT    time    0.08s  (  1.59s elapsed)
-  Total   time  1868.99s  (2060.17s elapsed)
+Overview:  
+<div style="background-color:lightgrey;width:100%;height:100%;">
+     
+      INIT    time    0.00s  (  0.00s elapsed)  
+      MUT     time  699.10s  (729.01s elapsed)  
+      GC      time  1169.81s  (1329.56s elapsed)  
+      RP      time    0.00s  (  0.00s elapsed)  
+      PROF    time    0.00s  (  0.00s elapsed)  
+      EXIT    time    0.08s  (  1.59s elapsed)  
+      Total   time  1868.99s  (2060.17s elapsed)  
+  
+      %GC     time      62.6%  (64.5% elapsed)  
+  
+      Alloc rate    1,694,144,469 bytes per MUT second  
+  
+      Productivity  37.4% of total user, 33.9% of total elapsed  
 
-  %GC     time      62.6%  (64.5% elapsed)
+</div>
 
-  Alloc rate    1,694,144,469 bytes per MUT second
+It can be seen that the program uses most of the time for garbage collection which lowers its productivity a lot. Thus, the amount of memory which is allocated during runtime needs to be reduced.
 
-  Productivity  37.4% of total user, 33.9% of total elapsed
+Detailed statistic:  
+<div style="background-color:lightgreen;width:100%;height:100%;">
 
-``
+	   transalign_prof +RTS -p -RTS 452.xml U50_vs_SP.xml  
+  
+	total time  =      753.48 secs   (753482 ticks @ 1000 us, 1 processor)  
+	total alloc = 782,868,820,008 bytes  (excludes profiling overheads)  
+  
+    COST CENTRE                      MODULE         %time     %alloc  
+  
+    group_al'''.merge            Align       39.0   43.7  
+    trans_align                  Align       38.4    9.7  
+    group_al'''.toMap            Align        8.3   26.7  
+    group_al'''                  Align        6.3    6.0  
+    readAlignmentCache           BlastCache   1.6    5.0  
+    group_al'''.toList           Align        1.1    1.3  
+    merge1                       Align        1.1    1.6  
+    readAlignments               Blast        0.9    1.9  
+    readAlignmentCache.unconvert BlastCache   0.4    1.3  
+
+</div>
+
+In the detailed analysis, a list is given which shows the methods having a large time and space consumption. In this way, I see which methods have to be changed. There are some more important methods which should be changed, but they are not listed in this summary.
 
 
 #Second Week
