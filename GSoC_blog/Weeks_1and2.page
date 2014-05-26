@@ -31,6 +31,8 @@ Analysis of time and space consumption of the program (Profiling) to see which p
 I did some profiling runs to see the productivity of the program, the time spend for garbage collection and allocation rate. Additionally, a detailed profiling run shows these information for each of the methods separately. Here, you can see a summary of the results.
 
 (results)
+    verbatim???***
+
 
 #Second Week
 
