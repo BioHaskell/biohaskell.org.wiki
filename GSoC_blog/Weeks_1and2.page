@@ -86,10 +86,42 @@ In my original timeline, this is the milestone for the first two weeks:
 I will look at the methods which need the largest amounts of time and space. I will think about how to change those methods or if it is necessary to rewrite them.
 
 ##Work Done
+I did some space profiling statistics and plots to see which methods have the highest space consumption. In the folling subsections you can see plots for the standard profiling showing different methods and a profiling plot showing which constructors allocate the highest amount of space.
+At the top of the plots, you can see which compiler flags I used to generate those statistics:
+
+- +RTS: linkage with a non-trivial runtime system  
+- -p: profiling  
+- -K100M: limitation of the stack space  
+- -hc: standard heap profiling  
+- -hd: profiling showing allocation by constructors  
+
+  
+###Standard heap profiling
+  
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: right;">
+<img  style="float: right" src="http://www.tbi.univie.ac.at/~sberkemer/transalign_prof_3105.png" alt="alternate text" width="100%" height="100%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure>
+  
+  
+  
+###Profiling showing the allocating constructors
+
+  
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: right;">
+<img  style="float: right" src="http://www.tbi.univie.ac.at/~sberkemer/transalign_prof_0106.png" alt="alternate text" width="100%" height="100%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure>
 
 
 #References
 
-[Profiling](http://book.realworldhaskell.org/read/profiling-and-optimization.html)
+[Profiling](http://book.realworldhaskell.org/read/profiling-and-optimization.html)  
+[Compiler flags](http://www.haskell.org/ghc/docs/latest/html/users_guide/runtime-control.html)  
   
 [Back](/GSoC_blog) to main page.
