@@ -121,10 +121,45 @@ At the top of the plots, you can see which compiler flags I used to generate tho
 
 
 ###Tracing
+The current version of transalign uses sparse matrices for the alignment algorithm. As the time and space profiling showed, lists are one of the causes for high time and space consumption. Tracing shows the sizes of the lists while the program is running.  
+One of the traces is done in the *group_al'''* method. This method uses lists to group together positions in the alignment. The output of the tracing is a table showing for each call of the *group_al'''* method the sizes of the lists. The list has the type *[Pos,[(Pos,Score)]]*. In the first column, the length of the outer list is given. The second column show the sum of the lengths of the inner lists. In this way, a small number would show a sparsa matrix, a high number shows that there are many lists which are not empty.  
+The table shows a summary of the output table done with R. The average values are 1829 and 164982 which indicates that the matrix is not a sparse matrix.  
 
 <div style="background-color:orange;width:100%;height:100%;">
+  
+      length y        sum $ map (length snd) y  
+     Min.   :   5       Min.   :       5  
+     1st Qu.: 448       1st Qu.:    1351  
+     Median :1881       Median :    5336  
+     Mean   :1829       Mean   :  164982  
+     3rd Qu.:2967       3rd Qu.:   31296  
+     Max.   :3954       Max.   :11056220  
 
-tracing summary  
+</div>
+
+
+The second table gives an analysis of the output of the transalign program started with a test set. This test set was also used for the profiling. Again, the summary is done with R.  
+The output of the program is a table showing the scores, lengths and positions of the aligned sequences of query and target (these columns are not shown here). p0, pn, q0 and qn are the start and end positions on both sequences. For this test set alignments with an average length of 412 was found.  
+
+<div style="background-color:lightblue;width:100%;height:100%;">
+
+
+         score             length         score/length  
+    Min.   :   0.79    Min.   :   5.0    Min.   :0.0800  
+    1st Qu.:  48.23    1st Qu.: 169.5    1st Qu.:0.1900  
+    Median :  89.06    Median : 343.0    Median :0.2800  
+    Mean   : 123.25    Mean   : 412.4    Mean   :0.2987  
+    3rd Qu.: 131.25    3rd Qu.: 503.5    3rd Qu.:0.3900  
+    Max.   :1369.80    Max.   :2634.0    Max.   :1.2200  
+
+
+           p0              pn               q0                qn  
+    Min.   :    1    Min.   : 2458    Min.   :   1.0    Min.   :   20.0  
+    1st Qu.: 4546    1st Qu.: 8524    1st Qu.:  47.0    1st Qu.:  490.5  
+    Median : 7825    Median :10792    Median : 121.0    Median :  673.0  
+    Mean   : 7567    Mean   :10353    Mean   : 281.1    Mean   : 1292.6  
+    3rd Qu.:10231    3rd Qu.:12646    3rd Qu.: 292.5    3rd Qu.: 1255.5  
+    Max.   :12856    Max.   :12913    Max.   :2732.0    Max.   :35213.0  
 
 </div>
 
