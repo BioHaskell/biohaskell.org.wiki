@@ -86,7 +86,8 @@ In my original timeline, this is the milestone for the first two weeks:
 I will look at the methods which need the largest amounts of time and space. I will think about how to change those methods or if it is necessary to rewrite them.
 
 ##Work Done
-I did some space profiling statistics and plots to see which methods have the highest space consumption. In the folling subsections you can see plots for the standard profiling showing different methods and a profiling plot showing which constructors allocate the highest amount of space.
+I did some space profiling statistics and plots to see which methods have the highest space consumption. In the space profiling statistics, it could be seen that a large part of the allocation is due to lists. That's why I also did a tracing to see the size of the lists.  
+In the folling subsections you can see plots for the standard profiling showing different methods and a profiling plot showing which constructors allocate the highest amount of space. Afterwards, you see the summary of the tracing.  
 At the top of the plots, you can see which compiler flags I used to generate those statistics:
 
 - +RTS: linkage with a non-trivial runtime system  
@@ -118,6 +119,14 @@ At the top of the plots, you can see which compiler flags I used to generate tho
 
 </figure>
 
+
+###Tracing
+
+<div style="background-color:orange;width:100%;height:100%;">
+
+tracing summary  
+
+</div>
 
 #References
 
