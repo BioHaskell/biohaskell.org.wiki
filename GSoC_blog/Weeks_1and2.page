@@ -99,17 +99,20 @@ At the top of the plots, you can see which compiler flags I used to generate tho
   
 ###Standard heap profiling
   
+If you look at the keys on the right, it can be seen that the first, second and fourth entry is due to reading the input files. The third entry and all others from the fifth entry on are from the 'real' program, mostly from the methods *trans_align* and *group_al'''*.  
+  
 <figure>
 <div style="width:50; font-size:60%; text-align:center; float: right;">
 <img  style="float: right" src="http://www.tbi.univie.ac.at/~sberkemer/transalign_prof_3105.png" alt="alternate text" width="100%" height="100%" style="padding-bottom: 1.0em;" />
 </div>
 
-</figure>
+</figure>  
   
+
   
   
 ###Profiling showing the allocating constructors
-
+The keys on the right shows as a first entry the list constructor since lists are used very often. The second and third entry are due to reading the input. The following two entry occur in the transalign program as positions of the alignment.
   
 
 <figure>
@@ -139,7 +142,7 @@ The table shows a summary of the output table done with R. The average values ar
 
 
 The second table gives an analysis of the output of the transalign program started with a test set. This test set was also used for the profiling. Again, the summary is done with R.  
-The output of the program is a table showing the scores, lengths and positions of the aligned sequences of query and target (these columns are not shown here). p0, pn, q0 and qn are the start and end positions on both sequences. For this test set alignments with an average length of 412 was found.  
+The output of the program is a table showing the scores, lengths and positions of the aligned sequences of query and target (these columns are not shown here). p0, pn, q0 and qn are the start and end positions on both sequences. For this test set alignments with an average length of 412 were found.  
 
 <div style="background-color:lightblue;width:100%;height:100%;">
 
@@ -162,6 +165,11 @@ The output of the program is a table showing the scores, lengths and positions o
     Max.   :12856    Max.   :12913    Max.   :2732.0    Max.   :35213.0  
 
 </div>
+
+
+#Next Weeks
+
+[Here](/GSoC_blog/Weeks_3and4), you can find the entry for the next two weeks.
 
 #References
 
