@@ -3,11 +3,23 @@ title: GSoC blog - 3rd and 4th Week
 toc: yes
 ...
 
+<figure>
+<div style="width:50; font-size:70%; text-align:center; float: right;">
+<img  style="float: right" src="http://s3.amazonaws.com/lyah/caveman.png" alt="alternate text" width="250" height="250" style="padding-bottom: 1.0em;" />
+  
+(source: http://learnyouahaskell.com,  
+cc Miran Lipovača)
+</div>
 
+</figure>
 
 #3rd Week
+Here is the milestone for the 3rd and 4th week from the original timeline:  
+*Milestone 2: Vector library and ADPfusion included.*  
 
 ##Work To Do
+Before start working to achieve the 2nd milestone, I need to *really* understand the core part of the transalign program, in particular methods like *group_al'''*. In this way I can decide whether to rewrite the code or just to change some parts.
+
 
 ##Work Done
 
