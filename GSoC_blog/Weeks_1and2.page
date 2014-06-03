@@ -97,6 +97,8 @@ At the top of the plots, you can see which compiler flags I used to generate tho
 - -hd: profiling showing allocation by constructors  
 
   
+The plots were done using the Haskell package *hp2pretty*. As an input, hp2pretty takes the output file of the profiling run, the .hp file.  
+  
 ###Standard heap profiling
   
 If you look at the keys on the right, it can be seen that the first, second and fourth entry is due to reading the input files. The third entry and all others from the fifth entry on are from the 'real' program, mostly from the methods *trans_align* and *group_al'''*.  
@@ -175,5 +177,6 @@ The output of the program is a table showing the scores, lengths and positions o
 
 [Profiling](http://book.realworldhaskell.org/read/profiling-and-optimization.html)  
 [Compiler flags](http://www.haskell.org/ghc/docs/latest/html/users_guide/runtime-control.html)  
+[hp2pretty](https://hackage.haskell.org/package/hp2pretty)  
   
 [Back](/GSoC_blog) to main page.
