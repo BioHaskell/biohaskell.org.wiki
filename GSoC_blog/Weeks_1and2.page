@@ -97,7 +97,7 @@ At the top of the plots, you can see which compiler flags I used to generate tho
 - -hd: profiling showing allocation by constructors  
 
   
-The plots were done using the Haskell package *hp2pretty*. As an input, hp2pretty takes the output file of the profiling run, the .hp file.  
+The plots were done using the Haskell package *hp2pretty*. As an input, hp2pretty takes the output file of the profiling run, the .hp file. See also the [references](http://biohaskell.org/GSoC_blog/Weeks_1and2#references) for some more information.  
   
 ###Standard heap profiling
   
@@ -176,7 +176,7 @@ The output of the program is a table showing the scores, lengths and positions o
 #References
 
 [Profiling](http://book.realworldhaskell.org/read/profiling-and-optimization.html)  
-[Compiler flags](http://www.haskell.org/ghc/docs/latest/html/users_guide/runtime-control.html)  
+[Compiler flags for profiling](http://www.haskell.org/ghc/docs/latest/html/users_guide/runtime-control.html)  
 [hp2pretty](https://hackage.haskell.org/package/hp2pretty)  
   
 [Back](/GSoC_blog) to main page.
