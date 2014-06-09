@@ -22,11 +22,18 @@ Before start working to achieve the 2nd milestone, I need to *really* understand
 
 
 ##Work Done
-
+The transalign program is written using lists which is efficient for sparse matrices. In the 2nd week, I encountered that the matrices are not sparse.  Thus, I changed the lists into vectors which is a more efficient datastructure in this case. By now, I included *Data.Vector* which is a boxed datatype. This will be changed into an unboxed vector datatype in the following week.
 
 #4th Week
+Here is the milestone for the 3rd and 4th week from the original timeline:  
+*Milestone 2: Vector library and ADPfusion included.*  
 
 ##Work To Do
+In the 4th coding week I plan to do:  
+- change the boxed vector datatype to an *Data.Vector.Unboxed*.  
+- do another profiling to see if using *Vector* instead of *List* already shows an improvement of time and space consumption.  
+- start looking at the *ADPfusion* library and think about how to include it in the program.  
+
 
 ##Work Done
 
@@ -35,6 +42,8 @@ Before start working to achieve the 2nd milestone, I need to *really* understand
 
 #References
 
+[The vector package](http://hackage.haskell.org/package/vector)  
+[The ADPfusion package](http://hackage.haskell.org/package/ADPfusion)  
 
 [Back](/GSoC_blog) to main page.  
 [Previous weeks](/GSoC_blog/Weeks_1and2).
