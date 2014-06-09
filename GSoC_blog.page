@@ -74,8 +74,12 @@ Interesting and useful!
 
 ##Paper
 
-[The transalign paper](http://dx.plos.org/10.1371/journal.pone.0054422).  
-The code can be found [here](http://malde.org/~ketil/biohaskell/transalign/).
+[The transalign paper:](http://dx.plos.org/10.1371/journal.pone.0054422) Malde K, Furmanek T (2013) Increasing Sequence Search Sensitivity with Transitive Alignments. PLoS ONE 8(2).
+
+
+##Code
+The original code can be found [here](http://malde.org/~ketil/biohaskell/transalign/).  
+[This](https://github.com/bsarah/transalign) is my github account containing the code I am currently working on.
 
 ##Haskell
 
