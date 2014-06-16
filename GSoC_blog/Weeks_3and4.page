@@ -36,8 +36,66 @@ In the 4th coding week I plan to do:
 
 
 ##Work Done
+During the last week I changed the code such that it is using *Vector.Unboxed* now. I did some profiling runs in between which are shown in the follwing sections.  
+
+###Vector included
+
+<div style="background-color:lightgrey;width:100%;height:100;">
+    transalign_prof +RTS -p -RTS ../../transalign/test-data/452.xml ../../transalign/test-data/U50_vs_SP.xml  
+  
+    total time  =     7144.50 secs   (7144502 ticks @ 1000 us, 1 processor)  
+    total alloc = 13,402,222,482,360 bytes  (excludes profiling overheads)  
+  
+    COST CENTRE                  MODULE  %time %alloc  
+  
+    trans_align                  Align    50.4   50.4  
+    merge1                       Align    24.6   26.4  
+    sort_column.filter_scores    Align    14.6   15.5  
+    group_al'''.merge            Align     5.8    2.6  
+    group_al'''.toMap            Align     1.2    1.7  
+
+</div>
+
+###Vector.Unboxed included
+
+<div style="background-color:lightblue;width:100%;height:100%;">
+    transalign_prof +RTS -p -RTS ../../transalign/test-data/452.xml ../../transalign/test-data/U50_vs_SP.xml  
+  
+    total time  =     6522.45 secs   (6522450 ticks @ 1000 us, 1 processor)  
+    total alloc = 5,627,596,415,256 bytes  (excludes profiling overheads)  
+  
+    COST CENTRE                  MODULE  %time %alloc  
+  
+    trans_align                   Align    71.5   44.5  
+    merge1                        Align    14.8   13.9  
+    group_al'''.merge             Align     5.0    6.1  
+    sort_column.filter_scores     Align     4.3    7.7  
+    group_al'''.toMap             Align     1.6    6.7  
+    trans_align.yt                Align     0.3    9.7  
+    trans_align.xt                Align     0.3    8.1  
+</div>
 
 
+###Method *trans_align* changed
+<div style="background-color:lightgreen;width:100%;height:100%;">
+    transalign_prof +RTS -p -RTS ../../transalign/test-data/452.xml ../../transalign/test-data/U50_vs_SP.xml  
+  
+    total time  =     2907.57 secs   (2907568 ticks @ 1000 us, 1 processor)  
+    total alloc = 3,566,418,978,384 bytes  (excludes profiling overheads)  
+  
+    COST CENTRE                   MODULE  %time %alloc  
+  
+    trans_align.go                Align    35.1   11.8  
+    merge1                        Align    33.4   21.9  
+    sort_column.filter_scores     Align    10.2   12.1  
+    group_al'''.merge             Align    10.0    9.6  
+    group_al'''.toMap             Align     3.6   10.5  
+    group_al'''.y                 Align     1.5    1.3  
+    trans_align                   Align     1.1    0.7  
+    trans_align.go.xt             Align     0.9   12.7  
+    trans_align.go.yt             Align     0.8   15.4  
+
+</div>
 #Next Weeks
 
 #References
