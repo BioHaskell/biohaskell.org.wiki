@@ -8,7 +8,7 @@ Here is the milestone for the 5th week from original proposal:
 *Milestone 3: Have another profiling statistic, which shows improvements.*
 
 ##Work To Do
-The plan for this week is to improve the current implementation using unboxed vectors such that there is an improvement in time and space consumption of the program. This will be done by going again through the code and replace 'expensive' functions by 'cheaper' ones, e.g. avoid *cons* with vectors. Addionally, *inlining* some functions should help to improve the running time. Another option is to look at *Haskell Core* to see where the compiler optimization is not done perfectly and change those parts in the program. 
+The plan for this week is to improve the current implementation using unboxed vectors such that there is an improvement in time and space consumption of the program. This will be done by going again through the code and replace 'expensive' functions by 'cheaper' ones, e.g. avoid *cons* with vectors. Addionally, *inlining* some functions should help to improve the running time. Another option is to look at *Haskell core* to see where the compiler optimization is not done perfectly and change those parts in the program. 
 
 ##Work Done
 
@@ -17,7 +17,7 @@ The plan for this week is to improve the current implementation using unboxed ve
 
 
 #References
-
+About [Haskell core](http://www.haskellforall.com/2012/10/hello-core.html).
 
 [Back](/GSoC_blog) to main page.  
 [Previous weeks](/GSoC_blog/Weeks_3and4).
