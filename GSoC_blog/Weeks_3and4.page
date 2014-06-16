@@ -39,6 +39,7 @@ In the 4th coding week I plan to do:
 During the last week I changed the code such that it is using *Vector.Unboxed* now. I did some profiling runs in between which are shown in the follwing sections.  
 
 ###Vector included
+Here, I replaced the lists by boxed vectors.  
 
 <div style="background-color:lightgrey;width:100%;height:100;">
     transalign_prof +RTS -p -RTS ../../transalign/test-data/452.xml ../../transalign/test-data/U50_vs_SP.xml  
@@ -57,6 +58,7 @@ During the last week I changed the code such that it is using *Vector.Unboxed* n
 </div>
 
 ###Vector.Unboxed included
+After changing the lists to vectors, I replaced the boxed vectors by unboxed ones. It can be seen that the resulting numbers for time and space usage decreased except for the trans_align method.  
 
 <div style="background-color:lightblue;width:100%;height:100%;">
     transalign_prof +RTS -p -RTS ../../transalign/test-data/452.xml ../../transalign/test-data/U50_vs_SP.xml  
@@ -77,6 +79,10 @@ During the last week I changed the code such that it is using *Vector.Unboxed* n
 
 
 ###Method *trans_align* changed
+Since *cons* in vectors needs O(n) whereas in list it just takes O(1) time, the *trans_align* method was rewritten to avoid the use of *cons*. In the profiling statistics it can be seen that the values for time and space consumption decreased in comparison to the statistics before.  
+For the method *merge1* the values increased which might also be caused by the use of *cons* with vectors.  
+
+
 <div style="background-color:lightgreen;width:100%;height:100%;">
     transalign_prof +RTS -p -RTS ../../transalign/test-data/452.xml ../../transalign/test-data/U50_vs_SP.xml  
   
@@ -97,6 +103,7 @@ During the last week I changed the code such that it is using *Vector.Unboxed* n
 
 </div>
 #Next Weeks
+[Here](/GSoC_blog/Week_5), you can find the entry for the next week.
 
 #References
 
