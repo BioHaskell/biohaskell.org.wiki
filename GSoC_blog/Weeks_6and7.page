@@ -1,0 +1,37 @@
+---
+title: GSoC blog - 6th and 7th Week
+toc: yes
+...
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: right;">
+<img  style="float: right" src="http://s3.amazonaws.com/lyah/smugpig.png" alt="alternate text" width="300" height="200" style="padding-bottom: 1.0em;" />
+  
+(source: http://learnyouahaskell.com,  
+cc Miran Lipovača)
+</div>
+
+</figure>
+
+#6th Week
+This week I have to leave the original timeline I gave in the proposal since changing the program seems to be more challenging than I thought. The milestone for the next weeks will be more or less the same as for the last weeks: *Change the code in a way, such that the time and space consumption will decrease*.  
+
+##Work To Do
+Since the changes I did until know did not show a significant decrease of time and space consumption, it will be necessary to think about other methods on how to change the program's code. What needs to be done this week is to get away from the sparse matrix representation in the program and use dense matrices.  
+
+
+##Work Done
+
+#7th Week
+
+##Work To Do
+
+##Work Done
+
+#Next Weeks
+
+#References
+
+
+[Back](/GSoC_blog) to main page.  
+[Previous weeks](/GSoC_blog/Weeks_5).  
