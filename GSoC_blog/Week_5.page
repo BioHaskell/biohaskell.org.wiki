@@ -3,6 +3,16 @@ title: GSoC blog - 5th Week
 toc: yes
 ...
 
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: right;">
+<img  style="float: right" src="http://s3.amazonaws.com/lyah/origami.png" alt="alternate text" width="250" height="250" style="padding-bottom: 1.0em;" />
+  
+(source: http://learnyouahaskell.com,  
+cc Miran Lipovača)
+</div>
+
+</figure>
+
 #5th week
 Here is the milestone for the 5th week from original proposal:  
 *Milestone 3: Have another profiling statistic, which shows improvements.*
@@ -11,7 +21,7 @@ Here is the milestone for the 5th week from original proposal:
 The plan for this week is to improve the current implementation using unboxed vectors such that there is an improvement in time and space consumption of the program. This will be done by going again through the code and replace 'expensive' functions by 'cheaper' ones, e.g. avoid *cons* with vectors. Addionally, *inlining* some functions should help to improve the running time. Another option is to look at *Haskell core* to see where the compiler optimization is not done perfectly and change those parts in the program. 
 
 ##Work Done
-Last week, I already changed the trans_align method. This week I rewrote the methods merge1 and group_al''' since they showed the largest values in time and space consumption. As you will see in the profiling statistics, the values decreased just slightly. This shows that some more improvements need to be done until the time and space consumption will decrease significantly.  
+Last week, I already changed the trans_align method using *unfoldr*. This week I rewrote the methods merge1 and group_al''' since they showed the largest values in time and space consumption. As you will see in the profiling statistics, the values decreased just slightly. This shows that some more improvements need to be done until the time and space consumption will decrease significantly.  
 
 
 <div style="background-color:lightgrey;width:100%;height:100%;">
