@@ -22,7 +22,7 @@ Since the changes I did until know did not show a significant decrease of time a
 
 ##Work Done
 
-The current version of transalign includes unboxed and boxed vectors and still an IntMap in *group_al'''* since this seems to be more efficient than changing it into vectors. I did profiling runs for both, the original and the current version with just a small subset of the test data as an input. It can be seen that for the small input, both versions need almost the same time and the current version needs less memory.  
+The current version of transalign includes unboxed and boxed vectors and still an IntMap in *group_al'''* since this seems to be more efficient than changing it into vectors. Additionally, the current version uses *ByteString.copy* such that the part of the input which is not used can be garbage collected. I did profiling runs for both, the original and the current version with just a small subset of the test data as an input. It can be seen that for the small input, both versions need almost the same time and the current version needs less memory.  
 
 Original transalign:  
 <div style="background-color:lightgrey;width:100%;height:100%;">
