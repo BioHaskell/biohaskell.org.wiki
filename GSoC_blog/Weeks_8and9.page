@@ -1,0 +1,42 @@
+---
+title: GSoC blog - 8th and 9th Week
+toc: yes
+...
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: right;">
+<img  style="float: right" src="http://s3.amazonaws.com/lyah/meekrat.png" alt="alternate text" width="100" height="200" style="padding-bottom: 1.0em;" />
+  
+(source: http://learnyouahaskell.com,  
+cc Miran Lipovača)
+</div>
+
+</figure>
+
+
+#8th Week
+
+I recognized that in my original timeline I forgot to include July, so I directly jumped from June to August, I'm sorry for that! But in this way, I gained a lot of time ;) .  
+So the milestone for the 8th and 9th week is to finish improving the *vector*-version of the program and start looking at the parallelization.  
+  
+##Work To Do
+
+Look *really* close at the *merge1* function (and probably some others) and try to find possibilities to reduce space consumption such that it will be possible to run the program on our usual computers.  
+
+##Work Done
+
+#9th Week
+The milestone for the 8th and 9th week is to finish improving the *vector*-version of the program and start looking at the parallelization.  
+
+##Work To Do
+
+##Work Done
+
+#Next Weeks
+
+#References
+My [github](https://github.com/bsarah/transalign) account for transalign.  
+  
+  
+[Back](/GSoC_blog) to main page.  
+[Previous weeks](/GSoC_blog/Weeks_6and7).  
