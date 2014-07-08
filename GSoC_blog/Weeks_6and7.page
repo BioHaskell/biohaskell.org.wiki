@@ -93,8 +93,31 @@ Since for a small input the original and the current version of transalign need 
 If I do profiling runs with the whole dataset as an input, the original transalign is still faster. The work for the 7th coding week will be including cost centers in the code to see which methods or data structures consume most of the time.  
 
 ##Work Done
+I found that *merge1* in *Align.hs* is the function which needs most of the space allocated by the program. Since the function uses *cons* operations, which need O(n) time for vectors using *unfoldr*, I reincluded lists at some parts. This reduced the memory consumption and running time about a half, as you can see in the excerpts of the profiling statistics. Since the memory consumption is an important part when running the program on consumer machines, some more reduction of the memory usage is needed to reach this goal.  
+  
+Before:
+<div style="background-color:orange;width:100%;height:100%;">
+  
+    transalign_prof +RTS -p -RTS ../../transalign/test-data/452.xml ../../transalign/test-data/U50_vs_SP.xml  
+  
+    total time  =      698.24 secs   (698239 ticks @ 1000 us, 1 processor)  
+    total alloc = 3,362,406,881,480 bytes  (excludes profiling overheads)  
+  
+</div>
+  
+After:
+<div style="background-color:lightgreen;width:100%;height:100%;">
+  
+    transalign_prof +RTS -p -RTS ../../transalign/test-data/452.xml ../../transalign/test-data/U50_vs_SP.xml  
+  
+    total time  =      322.91 secs   (322912 ticks @ 1000 us, 1 processor)  
+    total alloc = 1,289,345,690,776 bytes  (excludes profiling overheads)  
+  
+</div>
 
 #Next Weeks
+[Here](/GSoC_blog/Weeks_8and9), you can find the entry for the next two weeks.
+
 
 #References
 
