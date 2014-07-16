@@ -25,6 +25,12 @@ Look *really* close at the *merge1* function (and probably some others) and try 
 
 ##Work Done
 
+The original transalign program uses a dynamic programming approach to find the alignment with the highest score. During the last week I looked at the *merge1* function, which is part of the forward tracking through the DP matrix. In this step, an '*accumulator*' column is built. This process mainly needs *cons* operations. Since cons needs O(n) for vectors, but only O(1) for lists, I rewrote the accumulator column as a list as it is done in the original program.  
+The following profiling statistics is done using +RTS -N (parallel GC) -A4M (allocation area size) -H1G (heap size for GC) -s as additional compiler flags. 
+
+
+###Profiling statistic - original version of the program###
+
 To be able to compare directly, the following profiling statistics is the one based on the original code.  
 <div style="background-color:lightgrey;width:100%;height:100%;">
   
@@ -54,8 +60,9 @@ To be able to compare directly, the following profiling statistics is the one ba
 
 </div>
 
-The original transalign program uses a dynamic programming approach to find the alignment with the highest score. During the last week I looked at the *merge1* function, which is part of the forward tracking through the DP matrix. In this step, an '*accumulator*' column is built. This process mainly needs *cons* operations. Since cons needs O(n) for vectors, but only O(1) for lists, I rewrote the accumulator column as a list as it is done in the original program.  
-The following profiling statistics is done using +RTS -N (parallel GC) -A4M (allocation area size) -H1G (heap size for GC) -s as additional compiler flags. 
+
+
+###Profiling statistic - current version of the program###
 
 <div style="background-color:lightblue;width:100%;height:100%;">
   
@@ -87,6 +94,10 @@ The following profiling statistics is done using +RTS -N (parallel GC) -A4M (all
 
 </div>
 
+
+###Detailed profiling statistic###
+
+
 As it can be seen in the following detailed profiling statistic, time and space consumption decreased for *merge1*. Now it is again *group_al'''* which needs most of it.  
 
 <div style="background-color:lightgreen;width:100%;height:100%;">
@@ -109,6 +120,39 @@ As it can be seen in the following detailed profiling statistic, time and space 
     merge1             Align        0.7    1.5  
   
 </div>
+
+###Space profiling###
+
+
+This is the space consumption plot of the current version. It can be seen that the main part is consumes by *ARR_WORDS* which is the internal name for ByteArray#, in this case needed for ByteStrings the input is converted to.
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: center;">
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/transalign_vec_all_1607.png" alt="alternate text" width="100%" height="100%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure> 
+
+##Overview##
+The following plots show the development of the time and space consumption during the last weeks. The numbers on the X-axis show the weeks during GSoC, whereas the first week shows the data from the original version of the program. It can be seen that the current version is faster but stills needs more space than the original one.    
+  
+
+###Time consumption###
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: center;">
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/timeplot.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure> 
+  
+
+###Space consumption###
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: center;">
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/spaceplot.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure> 
 
 #9th Week
 The milestone for the 8th and 9th week is to finish improving the *vector*-version of the program and start looking at the parallelization.  
