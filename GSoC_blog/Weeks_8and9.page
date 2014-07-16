@@ -140,7 +140,7 @@ The following plots show the development of the time and space consumption durin
 ###Time consumption###
 <figure>
 <div style="width:50; font-size:60%; text-align:center; float: center;">
-<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/timeplot.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/timeplot2.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
 </div>
 
 </figure> 
@@ -149,7 +149,7 @@ The following plots show the development of the time and space consumption durin
 ###Space consumption###
 <figure>
 <div style="width:50; font-size:60%; text-align:center; float: center;">
-<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/spaceplot.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/spaceplot2.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
 </div>
 
 </figure> 
