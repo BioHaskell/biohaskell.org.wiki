@@ -140,7 +140,7 @@ The following plots show the development of the time and space consumption durin
 ###Time consumption###
 <figure>
 <div style="width:50; font-size:60%; text-align:center; float: center;">
-<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/timeplot2.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/plots/timeplot2.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
 </div>
 
 </figure> 
@@ -149,7 +149,7 @@ The following plots show the development of the time and space consumption durin
 ###Space consumption###
 <figure>
 <div style="width:50; font-size:60%; text-align:center; float: center;">
-<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/spaceplot2.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/plots/spaceplot2.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
 </div>
 
 </figure> 
@@ -163,6 +163,72 @@ At some parts, list were reincluded in the vector version of the program. We thi
 Additionally, there are some options to improve the *group_al'''* a bit more, e.g. replacing the *IntMap* by *Judy arrays* or *HashMaps*. 
 
 ##Work Done
+As a first step, I replaced the *IntMap* with a *HashMap* and did some time and space profiling, the results can be seen in the following plots. It can be seen that the program needs more time to run but less space.  
+
+###Time profiling
+
+<div style="background-color:lightblue;width:100%;height:100%;">
+  
+    1,422,297,359,944 bytes allocated in the heap  
+    673,587,351,560 bytes copied during GC  
+    11,549,725,664 bytes maximum residency (66 sample(s))  
+    4,755,821,272 bytes maximum slop  
+    34524 MB total memory in use (0 MB lost due to fragmentation)  
+  
+                                    Tot time (elapsed)    Avg pause    Max pause  
+    Gen  0     342973 colls,     0 par   870.90s   914.44s     0.0027s    1.1391s  
+    Gen  1        66 colls,     0 par   113.79s   193.54s     2.9325s    17.9332s  
+  
+    TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)  
+  
+    SPARKS: 327 (0 converted, 0 overflowed, 0 dud, 9 GC'd, 318 fizzled)  
+  
+    INIT    time    0.00s  (  0.00s elapsed)  
+    MUT     time  719.96s  (847.34s elapsed)  
+    GC      time  984.69s  (1107.98s elapsed)  
+    RP      time    0.00s  (  0.00s elapsed)  
+    PROF    time    0.00s  (  0.00s elapsed)  
+    EXIT    time    0.02s  (  0.02s elapsed)  
+    Total   time  1704.68s  (1955.35s elapsed)  
+  
+    Alloc rate    1,975,530,983 bytes per MUT second  
+  
+    Productivity  42.2% of total user, 36.8% of total elapsed  
+  
+
+</div>
+
+###Space profiling
+
+
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: center;">
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/plots/transalign_vec_allcache2007.png" alt="alternate text" width="100%" height="100%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure> 
+
+
+###Overview plots
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: center;">
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/plots/timeplot3b.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure> 
+  
+  
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: center;">
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/plots/spaceplot3b.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure> 
+
+
 
 #Next Weeks
 
