@@ -1,0 +1,40 @@
+---
+title: GSoC blog - 8th and 9th Week
+toc: yes
+...
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: right;">
+<img  style="float: right" src="http://s3.amazonaws.com/lyah/quickman.png" alt="alternate text" width="90%" height="90%" style="padding-bottom: 1.0em;" />
+   
+(source: http://learnyouahaskell.com,  
+cc Miran Lipovača)
+</div>
+
+</figure>
+
+
+#10th Week
+
+By now, the current version of the program is faster and need much less memory than the original version. To be able to run this program on a standard computer, it is necessary that the memory consumption decreases a bit more.
+
+##Work To Do
+For the purpose of being able to run the program on a standard machine, *Judy arrays* will be included in the program. Judy arrays are a high performance data structure with low memory consumption and they are sorted by default, since the transalign program requires the positions in the alignment to be sorted.
+
+##Work Done
+
+
+#11th Week
+
+##Work To Do
+
+##Work Done
+
+#Next Weeks
+
+#References
+[Judy arrays on Wikipedia](http://en.wikipedia.org/wiki/Judy_array)  
+  
+  
+[Back](/GSoC_blog) to main page.  
+[Previous weeks](/GSoC_blog/Weeks_8and9).
