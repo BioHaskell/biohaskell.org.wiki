@@ -26,8 +26,8 @@ Look *really* close at the *merge1* function (and probably some others) and try 
 ##Work Done
 
 The original transalign program uses a dynamic programming approach to find the alignment with the highest score. During the last week I looked at the *merge1* function, which is part of the forward tracking through the DP matrix. In this step, an '*accumulator*' column is built. This process mainly needs *cons* operations. Since cons needs O(n) for vectors, but only O(1) for lists, I rewrote the accumulator column as a list as it is done in the original program.  
-The following profiling statistics is done using +RTS -N (parallel GC) -A4M (allocation area size) -H1G (heap size for GC) -s as additional compiler flags. 
-
+The following profiling statistics is done using +RTS -N (parallel GC) -A4M (allocation area size) -H1G (heap size for GC) -s as additional compiler flags.  
+In total it can be seen that the current version became faster than the original version of the program. The amount of memory in use decreased from 53 GB needed by the original program to 37 GB for the current version.  
 
 ###Profiling statistic - original version of the program###
 
@@ -163,7 +163,7 @@ At some parts, list were reincluded in the vector version of the program. We thi
 Additionally, there are some options to improve the *group_al'''* a bit more, e.g. replacing the *IntMap* by *Judy arrays* or *HashMaps*. 
 
 ##Work Done
-As a first step, I replaced the *IntMap* with a *HashMap* and did some time and space profiling, the results can be seen in the following plots. It can be seen that the program needs more time to run but less space.  
+As a first step, I replaced the *IntMap* with a *HashMap*. To be able to compare both versions easily, I wrote an additional method called group_al4 which includes the HashMap. Afterwards, I did some time and space profiling. The results can be seen in the following plots. In comparison to last week's version, the version including the HashMap is a bit slower (but still faster than the original version) and the amount of total memory in use again decreased from 37 GB to 34 GB.  
 
 ###Time profiling
 
@@ -211,6 +211,8 @@ As a first step, I replaced the *IntMap* with a *HashMap* and did some time and 
 
 
 ###Overview plots
+I updated the overview plots, including the 9th week now, and used a logarithmic scale for the y-axis. 
+
 
 <figure>
 <div style="width:50; font-size:60%; text-align:center; float: center;">
@@ -239,6 +241,7 @@ As a first step, I replaced the *IntMap* with a *HashMap* and did some time and 
 
 
 #Next Weeks
+[Here](/GSoC_blog/Weeks_10and11), you can find the entry for the next two weeks.
 
 #References
 My [github](https://github.com/bsarah/transalign) account for transalign.  
