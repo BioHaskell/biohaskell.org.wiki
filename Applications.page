@@ -55,6 +55,14 @@ generating various statistics and plots.
 
 [kmc](/Applications/kmc) is a k-mer counter, it reads nucleotide sequences in Fasta or FastQ format to generate an index, and can then extract various information from this.
 
+## [varan](/Applications/Varan) - a variant analyzer
+
+Very much a work in progress, so although the [wiki page](/Applications/Varan) and the [README file](http://malde.org/~ketil/biohaskell/varan/README.md) are more or less up-to-date, the most reliable source of
+information is probably the `--help` output.
+
+In addition to measures like Fst and nucleotide diversity, it also implements a set of measures based on
+allele frequency confidence intervals, including [expected site information](http://blog.malde.org/posts/expected-site-information.html).
+
 ## Simple [examples](/Applications/Bio-examples)
 
 The [bio library](/Libraries/Bio) contains a set of [small programs](/Applications/Bio-examples) meant to both illustrate library usage as well as provide 
