@@ -23,6 +23,11 @@ For the purpose of being able to run the program on a standard machine, *Judy ar
 
 ##Work Done
 
+*Judy arrays* are a time- and memory-efficient data structure. Its elements are sorted by default. This is an important point for transalign since when filling the dynamic programming matrix, the elements need to be sorted.  
+One of the least efficient parts of transalign was the *group_al''' method*. Originally, *group_al'''* was implemented using an IntMap. To make this part more efficient, the IntMap was first replaced by a HashMap during the 9th week. During the last week, Judy arrays were implemented in the code replacing the HashMap. This caused a significant improvement in the running time of the program, since the running time decreased from a total of **1704.68 seconds** to **724.29 seconds** in total. Also the memory consumption decreased from around **34 GB** to around **30 GB**. This can be seen in the following profiling statistic and the time and space profiling plots.  
+  
+###Profiling statistics and plots
+
 <div style="background-color:lightblue;width:100%;height:100%;">
   
     1,110,112,107,088 bytes allocated in the heap  
@@ -71,7 +76,11 @@ For the purpose of being able to run the program on a standard machine, *Judy ar
 
 #11th Week
 
+The running time of transalign reached an acceptable value. The memory consumption could be decreased further to be able to use the program on a standard computer.  
+
 ##Work To Do
+
+Work a bit more on the memory consumption and finally work on the parallelization.  
 
 ##Work Done
 
