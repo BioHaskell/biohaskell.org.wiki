@@ -1,5 +1,5 @@
 ---
-title: GSoC blog - 8th and 9th Week
+title: GSoC blog - 10th and 11th Week
 toc: yes
 ...
 
@@ -23,6 +23,51 @@ For the purpose of being able to run the program on a standard machine, *Judy ar
 
 ##Work Done
 
+<div style="background-color:lightblue;width:100%;height:100%;">
+  
+    1,110,112,107,088 bytes allocated in the heap  
+    125,637,745,960 bytes copied during GC  
+    9,567,909,120 bytes maximum residency (29 sample(s))  
+    4,740,818,072 bytes maximum slop  
+    30622 MB total memory in use (0 MB lost due to fragmentation)  
+  
+                                    Tot time (elapsed)  Avg pause  Max pause  
+    Gen  0     265443 colls,     0 par   120.74s   127.53s     0.0005s    0.6264s  
+    Gen  1        29 colls,     0 par   22.93s   37.35s     1.2880s    7.4612s  
+  
+    TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)  
+  
+    SPARKS: 327 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 327 fizzled)  
+  
+    INIT    time    0.00s  (  0.00s elapsed)  
+    MUT     time  580.59s  (590.03s elapsed)  
+    GC      time  143.67s  (164.88s elapsed)  
+    RP      time    0.00s  (  0.00s elapsed)  
+    PROF    time    0.00s  (  0.00s elapsed)  
+    EXIT    time    0.02s  (  0.02s elapsed)  
+    Total   time  724.29s  (754.93s elapsed)  
+  
+    Alloc rate    1,912,044,677 bytes per MUT second  
+  
+    Productivity  80.2% of total user, 76.9% of total elapsed  
+  
+</div>
+
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: center;">
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/plots/timeplot5.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure> 
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: center;">
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/plots/totalmem2.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+</div>
+
+</figure> 
+
 
 #11th Week
 
@@ -34,6 +79,7 @@ For the purpose of being able to run the program on a standard machine, *Judy ar
 
 #References
 [Judy arrays on Wikipedia](http://en.wikipedia.org/wiki/Judy_array)  
+[Judy arrays on hackage](http://hackage.haskell.org/package/judy-0.2.2/docs/Data-Judy.html)  
   
   
 [Back](/GSoC_blog) to main page.  
