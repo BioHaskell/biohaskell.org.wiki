@@ -1,0 +1,38 @@
+---
+title: GSoC blog - 12th and 13th Week
+toc: yes
+...
+
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: right;">
+<img  style="float: right" src="http://s3.amazonaws.com/lyah/bonus.png" alt="alternate text" width="90%" height="90%" style="padding-bottom: 1.0em;" />
+   
+(source: http://learnyouahaskell.com,  
+cc Miran Lipovača)
+</div>
+
+</figure>
+
+
+#12th Week
+
+The last week before the pencils down! As a small milestone I would like to check again the code to see if there are still possibilities which may improve the space consumption.
+
+##Work To Do
+
+Look at the code and try to do some more improvements with small changes.
+
+##Work Done
+
+
+#13th Week
+
+##Work To Do
+
+##Work Done
+
+#References
+  
+  
+[Back](/GSoC_blog) to main page.  
+[Previous weeks](/GSoC_blog/Weeks_10and11).
