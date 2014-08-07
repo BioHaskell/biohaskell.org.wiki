@@ -84,8 +84,14 @@ Work a bit more on the memory consumption and finally work on the parallelizatio
 
 ##Work Done
 
+This week, I worked on the parallelization. I tried to include *parMap*, *parBuffer* and *parListChunk* at different points in the program. I got many different result which could never increase the memory usage and just sometimes had a better running time than the current version. Since our aim is to increase the memory consumption significantly, I decided not to parallelize the program. In the end, I included parBuffer in *merge_aligns*, but nothing else.  
+  
+(Plots)  
+
 #Next Weeks
 
+[Here](/GSoC_blog/Weeks_12and13), you can find the entry for the next two weeks.  
+  
 #References
 [Judy arrays on Wikipedia](http://en.wikipedia.org/wiki/Judy_array)  
 [Judy arrays on hackage](http://hackage.haskell.org/package/judy-0.2.2/docs/Data-Judy.html)  
