@@ -86,9 +86,17 @@ Work a bit more on the memory consumption and finally work on the parallelizatio
 
 This week, I worked on the parallelization. I tried to include *parMap*, *parBuffer* and *parListChunk* at different points in the program. I got many different result which could never increase the memory usage and just sometimes had a better running time than the current version. Since our aim is to increase the memory consumption significantly, I decided not to parallelize the program right now. There might be some possibilities but the program is rather complex. 
 
-I included parBuffer in *merge_aligns*, since it produced the best result regarding time and space consumption.
+I included parBuffer in *merge_aligns*, since it has the lowest memory consumtion and an acceptable low running time. Since we focus on the memory consumption, parBuffer is the best solution.  
+  
 
+<figure>
+<div style="width:50; font-size:60%; text-align:center; float: center;">
+<img  style="float: center" src="http://www.tbi.univie.ac.at/~sberkemer/parallel/paraplot.png" alt="alternate text" width="50%" height="50%" style="padding-bottom: 1.0em;" />
+</div>
 
+</figure> 
+
+  
 #Next Weeks
 
 [Here](/GSoC_blog/Weeks_12and13), you can find the entry for the next two weeks.  
