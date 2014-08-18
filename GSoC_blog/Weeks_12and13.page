@@ -99,7 +99,8 @@ As a rough calculation between the first and the last weeks' results, the runnin
 </div>  
   
   
-The final version of the code can be found [here](https://github.com/bsarah/transalign/tree/vector-work).
+The final version of the code can be found [here](https://github.com/bsarah/transalign/tree/vector-work).  
+The profiling runs are done using the parameters +RTS -s -H1G -A4M -N .  
 
   
 #References
