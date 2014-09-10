@@ -26,6 +26,9 @@ Using it ensures that libraries are compatible, and that the same types are used
   Functionality for dealing with SFF files, as produced by Roche 454 and ABI Ion Torrent sequences.  Includes the [flower](Applications/Flower)
 executable, which can convert SFF files into a variety of formats.
 
+### [Genbank](http://hackage.haskell.org/package/Genbank)
+  Genbank libary contains tools, parser and datastructures for the NCBI (National Center for Biotechnology Information) Genbank format. 
+
 ## Alignment format parsers
 
 ### [blastxml](http://hackage.haskell.org/package/blastxml)
