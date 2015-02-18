@@ -27,6 +27,7 @@ Everybody is of course welcome to discuss this on the biohaskell mailing list.
 * [GSOC/transalign]() - transalign performance improvements (Sarah Berkemer, 2014)
 * [GSOC/transalignws]() - building a transalign web app
 * [GSOC/kmerindex]() - fast, compact hashing of large values (>64bit)
+* [GSOC/ADP-lowlevel]() - a bunch of ``missed optimization opportunities''
 
 # Mentors
 
