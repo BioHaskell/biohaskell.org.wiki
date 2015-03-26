@@ -19,7 +19,7 @@ Using it ensures that libraries are compatible, and that the same types are used
 ### [biofasta](Libraries/biofasta)
   Reading and writing (although biocore can generate Fasta-formatted ByteStrings directly) Fasta-formatted sequences.
 
-### [biofastq](http://hackage.haskell.org/package/blastxml)
+### [biofastq](http://hackage.haskell.org/package/biofastq)
   Reading and writing (but see above) FastQ-formatted sequences.
 
 ### [biosff](Libraries/biosff)
