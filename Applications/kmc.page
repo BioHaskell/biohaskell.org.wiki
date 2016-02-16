@@ -11,20 +11,28 @@ In contrast to most other tools of its kind, kmc uses Judy arrays to store k-mer
 
 ## Basic functionality
 
-Currently, kmc has much of the same functionality as similar tools like Khmer or jellyfish.  It is about one third of the speed of jellyfish (which I believe is about the fastest in its class).  It does have some advantages though, the index is smaller than the one produced by jellyfish, and you don't have to go through the extra step of merging the index files afterwards.  Also, kmc supports writing to and reading from standard output, so if you just want a quick histogram, you can pipe 'kmc count' directly into 'kmc hist', avoiding the need for writing the index to disk.
+Currently, kmc has much of the same functionality as similar tools like Khmer or jellyfish.  It can count k-mers up to a size of 32 (due to the Judy array's limitation of 64 bits), and it can now also do partial indexes.  The latter means that the counting process can be broken up into smaller sub-processes (and there's a script included for doing that) and the outputs merged.  Indexing 200Gb of FastQ data broken into 32 processes takes 1:40 to 3:00 hours for the processes (using 32 2.7GHz Xeon cores), and then 47 minutes for merging.  This is in the ballpark for other tools mentioned in the [http://www.ncbi.nlm.nih.gov/pubmed/24618471](Turtle paper), but with kmx, each process takes from 700MB to 6GB of RAM, meaning it could easily be distributed over a cluster on normal workstations, or you could run them sequentially on your laptop.
+
+## File format
+
+Kmx uses a compressed file format, with uses a differential coding of the kmers, making it compact as well as simple to parse and generate, and which allows for streaming analysis (e.g. histograms and regression).  One would wish others would adopt it, but I don't get my hopes up.
+
+## Downscaling k-mer size
+
+A k-mer index built for a certain size k can also be downscaled during analysis, so you can for instance generate a set of histograms for k-mer sizes 22-32 without recounting each k-mer size.  (To be honest, this is approximate, as this only count prefixes of the counted k-mers, you lose a few at the end of each input sequence.)
 
 ## Usage
 
 The --help option is guaranteed to give you more detailed and accurate and up-to-date information, but here's a quick overview:
 
-- kmc count - builds the k-mer index
+- kmx count - builds the k-mer index
 
-- kmc dump - dump k-mers and associated counts
+- kmx dump - dump k-mers and associated counts
 
-- kmc hist - output a histogram of frequencies and the number of k-mers with this frequency
+- kmx hist - output a histogram of frequencies and the number of k-mers with this frequency
 
-- kmc corr - produce correlations and regression parameters between k-mer indices
+- kmx corr - produce correlations and regression parameters between k-mer indices
 
 ## Get it
 
-...from the darcs repository at [http://malde.org/~ketil/biohaskell/kmc]().
+...from the darcs repository at [http://malde.org/~ketil/biohaskell/kmx]().
