@@ -1,17 +1,16 @@
 ---
-title: kmc
+title: kmx
 toc: no
 ...
 
 ## Counting k-mers
 
-kmc is a program that reads input sequences in Fasta or FastQ format, and builds a k-mer index.  Currently, k-mers are counted together with their reverse complement, this is usually what you want.
-
-In contrast to most other tools of its kind, kmc uses Judy arrays to store k-mers instead of hash tables.  In practice, this doesn't matter a whole lot, but I think in many cases, kmc may use less memory.
+kmx is a program that reads input sequences in Fasta or FastQ format, and builds a k-mer index.  Currently, k-mers are counted together with their reverse complement, this is usually what you want.
+In contrast to most other tools of its kind, kmx uses Judy arrays to store k-mers instead of hash tables.  In practice, this doesn't matter a whole lot, but I think in many cases, kmx may use less memory.
 
 ## Basic functionality
 
-Currently, kmc has much of the same functionality as similar tools like Khmer or jellyfish.  It can count k-mers up to a size of 32 (due to the Judy array's limitation of 64 bits), and it can now also do partial indexes.  The latter means that the counting process can be broken up into smaller sub-processes (and there's a script included for doing that) and the outputs merged.  Indexing 200Gb of FastQ data broken into 32 processes takes 1:40 to 3:00 hours for the processes (using 32 2.7GHz Xeon cores), and then 47 minutes for merging.  This is in the ballpark for other tools mentioned in the [Turtle paper](http://www.ncbi.nlm.nih.gov/pubmed/24618471), but with kmx, each process takes from 700MB to 6GB of RAM, meaning it could easily be distributed over a cluster on normal workstations, or you could run them sequentially on your laptop.
+Currently, kmc has much of the same functionality as similar tools like Khmer or jellyfish.  It can count k-mers up to a size of 32 (due to the Judy array's limitation of 64 bits), and it can now also do partial indexes.  The latter means that the counting process can be broken up into smaller sub-processes (and there's a [script](http://malde.org/~ketil/biohaskell/kmx/scripts/build-dist.sh) included for doing that) and the outputs merged.  Indexing 200Gb of FastQ data broken into 32 processes takes 1:40 to 3:00 hours for the processes (using 32 2.7GHz Xeon cores), and then 47 minutes for merging.  This is in the ballpark for other tools mentioned in the [Turtle paper](http://www.ncbi.nlm.nih.gov/pubmed/24618471), but with kmx, each process takes from 700MB to 6GB of RAM, meaning it could easily be distributed over a cluster on normal workstations, or you could run them sequentially on your laptop.
 
 ## File format
 
