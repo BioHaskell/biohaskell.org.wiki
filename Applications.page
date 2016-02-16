@@ -51,9 +51,10 @@ generating various statistics and plots.
 
 [Transalign](http://blog.malde.org/posts/transitive-alignments.html) is a program to generate highly sensitive alignments (typically to some curated sequence database) by using a large intermediate database (typically NR or UniProt).  See also this [PLoS ONE article](http://www.plosone.org/article/info:doi/10.1371/journal.pone.0054422)
 
-## kmc - a k-mer counter
+## ~~kmc~~ - a k-mer counter
 
-[kmc](/Applications/kmc) is a k-mer counter, it reads nucleotide sequences in Fasta or FastQ format to generate an index, and can then extract various information from this.
+[kmx](/Applications/kmc) is a k-mer counter, it reads nucleotide sequences in Fasta or FastQ format to generate an index, and can then extract various information from this.
+It used to be called kmc, but somebody took that name for another k-mer counter.
 
 ## [varan](/Applications/Varan) - a variant analyzer
 
