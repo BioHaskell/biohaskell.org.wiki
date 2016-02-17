@@ -22,7 +22,7 @@ A k-mer index built for a certain size k can also be downscaled during analysis,
 
 ## Usage
 
-The --help option is guaranteed to give you more detailed and accurate and up-to-date information, but here's a quick overview:
+The --help option is guaranteed to give you more detailed and accurate and up-to-date information than this, but here's a quick overview of the different modes:
 
 - kmx count - builds the k-mer index
 
@@ -31,6 +31,8 @@ The --help option is guaranteed to give you more detailed and accurate and up-to
 - kmx hist - output a histogram of frequencies and the number of k-mers with this frequency
 
 - kmx corr - produce correlations and regression parameters between k-mer indices
+
+- kmx heatmap - produces a heatmap of k-mer frequencies across two indices
 
 ## Get it
 
