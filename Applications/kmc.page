@@ -10,11 +10,11 @@ In contrast to most other tools of its kind, kmx uses Judy arrays to store k-mer
 
 ## Basic functionality
 
-Currently, kmc has much of the same functionality as similar tools like Khmer or jellyfish.  It can count k-mers up to a size of 32 (due to the Judy array's limitation of 64 bits), and it can now also do partial indexes.  The latter means that the counting process can be broken up into smaller sub-processes (and there's a [script](http://malde.org/~ketil/biohaskell/kmx/scripts/build-dist.sh) included for doing that) and the outputs merged.  Indexing 200Gb of FastQ data broken into 32 processes takes 1:40 to 3:00 hours for the processes (using 32 2.7GHz Xeon cores), and then 47 minutes for merging.  This is in the ballpark for other tools mentioned in the [Turtle paper](http://www.ncbi.nlm.nih.gov/pubmed/24618471), but with kmx, each process takes from 700MB to 6GB of RAM, meaning it could easily be distributed over a cluster on normal workstations, or you could run them sequentially on your laptop.
+Currently, kmc has much of the same functionality as similar tools like Khmer or jellyfish.  It can count k-mers up to a size of 32 (due to the Judy array's limitation of 64 bits), and it can now also do partial indexes.  The latter means that the counting process can be broken up into smaller sub-processes (and there's a [script](http://malde.org/~ketil/biohaskell/kmx/scripts/build-dist.sh) included for doing that) and the outputs merged.  Indexing 200GB of FastQ data broken into 32 processes takes 1:40 to 3:00 hours for the processes (using 32 2.7GHz Xeon cores), and then 47 minutes for merging.  This is in the ballpark for other tools mentioned in the [Turtle paper](http://www.ncbi.nlm.nih.gov/pubmed/24618471), but with kmx, each process takes from 700MB to 6GB of RAM, meaning it could easily be distributed over a cluster on normal workstations, or you could run them sequentially on your laptop.  (Running it in a single-threaded process takes 21 hours.)
 
 ## File format
 
-Kmx uses a compressed file format, with uses a differential coding of the kmers, making it compact as well as simple to parse and generate, and which allows for streaming analysis (e.g. histograms and regression).  One would wish others would adopt it, but I don't get my hopes up.
+Kmx uses a compressed file format, with uses a differential coding of the kmers, making it compact as well as simple to parse and generate, and which allows for streaming analysis (e.g. histograms and regression).  One would wish others would adopt it, but I don't get my hopes up.  The 200GB test data results in a 20GB index.
 
 ## Downscaling k-mer size
 
