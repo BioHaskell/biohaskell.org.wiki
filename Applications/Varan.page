@@ -19,3 +19,7 @@ Varan can also calculate traditional measures like nucleotide divserity or F_ST,
 ## Get it
 
  - [darcs repository](http://malde.org/~ketil/biohaskell/varan)
+
+## Cite it
+
+If you use varan, please cite the [article](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4239578/).
