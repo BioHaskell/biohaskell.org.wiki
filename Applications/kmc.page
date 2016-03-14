@@ -3,9 +3,9 @@ title: kmx
 toc: no
 ...
 
-## Counting k-mers
+## Counting k-mers 
 
-kmx is a program that reads input sequences in Fasta or FastQ format, and builds a k-mer index.  Currently, k-mers are counted together with their reverse complement, this is usually what you want.
+*kmx* is a program that reads input sequences in Fasta or FastQ format, and builds a k-mer index.  Currently, k-mers are counted together with their reverse complement, this is usually what you want.
 In contrast to most other tools of its kind, kmx uses Judy arrays to store k-mers instead of hash tables.  In practice, this doesn't matter a whole lot, but I think in many cases, kmx may use less memory.
 
 ## Basic functionality
@@ -37,4 +37,6 @@ The --help option is guaranteed to give you more detailed and accurate and up-to
 ## Get it
 
 ...from the darcs repository at [http://malde.org/~ketil/biohaskell/kmx]().
+
 ...or use its new home at GitHub, [http://github.com/ketil-malde/kmx]().
+![](https://travis-ci.org/ketil-malde/kmx.svg?branch=master)
