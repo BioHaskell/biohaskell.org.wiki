@@ -9,6 +9,8 @@ In addition to this wiki, there is a mailing list.  Work is afoot to get this ba
 
 # Projects
 
+Most of the Biohaskell source code is available from the [biohaskell organization](https://github.com/biohaskell) on GitHub.  In addition, some code is availalbe from personal GitHub repositories (e.g. [https://github.com/ketil-malde/]())
+
 # Blogs and personal web pages
 
 [Ketil's blog](http://blog.malde.org/) documents stuff related to the [bio](/Libraries/Bio) library and the applications using it.
