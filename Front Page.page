@@ -9,7 +9,7 @@ Here you can find information on using the [Haskell](http://haskell.org/) progra
 
 There is a [Bioinformatics](http://hackage.haskell.org/packages/archive/pkg-list.html#cat:bioinformatics) section on HackageDB, containing various bioinformatics [programs](Applications) and [libraries](Libraries) written in Haskell.
 
-If you want to participate in the [community](Community), there is a mailing list, but the mailman server is currently not operational. Please contact [Ketil](mailto:ketil@malde.org) to be added to the list.
+If you want to participate in the [community](Community), there is a mailing list, you can use the [mailman interface](http://biohaskell.org/cgi-bin/mailman/listinfo/biohaskell) to manage your subscription.
 
 Participating in a **Google summer of code** project could be a good way to get involved, more information is [here](/Google_Summer_of_Code).
 
