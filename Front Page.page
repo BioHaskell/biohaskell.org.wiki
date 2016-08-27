@@ -7,7 +7,7 @@ toc: no
 Here you can find information on using the [Haskell](http://haskell.org/) programming language to solve bioinformatics problems.
 
 
-There is a [Bioinformatics](http://hackage.haskell.org/packages/archive/pkg-list.html#cat:bioinformatics) section on HackageDB, containing various bioinformatics [programs](Applications) and [libraries](Libraries) written in Haskell.
+There is a [Bioinformatics](http://hackage.haskell.org/packages/archive/pkg-list.html#cat:Bioinformatics) section on HackageDB, containing various bioinformatics [programs](Applications) and [libraries](Libraries) written in Haskell.
 
 If you want to participate in the [community](Community), there is a mailing list, you can use the [mailman interface](http://biohaskell.org/cgi-bin/mailman/listinfo/biohaskell) to manage your subscription.
 
