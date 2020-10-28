@@ -1,4 +1,4 @@
-# Examples from the [bio](/Libraries/Bio) library
+# Examples from the [bio](Libraries/Bio) library
 
 The 'bio' library contains a directory /examples that are intended to
 demonstrate various useful functionality, as well as being useful tools

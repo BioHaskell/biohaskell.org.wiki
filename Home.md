@@ -7,7 +7,7 @@ There is a [Bioinformatics](http://hackage.haskell.org/packages/archive/pkg-list
 
 If you want to participate in the [community](Community), there is a mailing list, you can use the [mailman interface](http://biohaskell.org/cgi-bin/mailman/listinfo/biohaskell) to manage your subscription.
 
-Participating in a **Google summer of code** project could be a good way to get involved, more information is [here](/Google_Summer_of_Code).
+Participating in a **Google summer of code** project could be a good way to get involved, more information is [here](Google_Summer_of_Code).
 
 # What is Haskell?
 
@@ -23,6 +23,6 @@ led to tremendous amounts of data on genes and genomes, proteins, and complex in
 Biohaskell - the name, the mailing list, the logo, this wiki - is intended as an umbrella for software that is implemented in Haskell for working with biological data.
 If you are developing software that fits the bill, you are by definition a Biohaskell developer, and encouraged to make use of those resources, and in particular, to subscribe to the mailing list.  Welcome!
 
-# [Citing BioHaskell](/Citing)
+# [Citing BioHaskell](Citing)
 
-# [Contributors](/Contributors)
+# [Contributors](Contributors)

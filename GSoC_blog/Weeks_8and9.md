@@ -237,7 +237,7 @@ I updated the overview plots, including the 9th week now, and used a logarithmic
 
 
 #Next Weeks
-[Here](/GSoC_blog/Weeks_10and11), you can find the entry for the next two weeks.
+[Here](GSoC_blog/Weeks_10and11), you can find the entry for the next two weeks.
 
 #References
 My [github](https://github.com/bsarah/transalign) account for transalign.  
@@ -248,5 +248,5 @@ My [github](https://github.com/bsarah/transalign) account for transalign.
   
   
   
-[Back](/GSoC_blog) to main page.  
-[Previous weeks](/GSoC_blog/Weeks_6and7).  
+[Back](GSoC_blog) to main page.  
+[Previous weeks](GSoC_blog/Weeks_6and7).  

@@ -167,7 +167,7 @@ The output of the program is a table showing the scores, lengths and positions o
 
 #Next Weeks
 
-[Here](/GSoC_blog/Weeks_3and4), you can find the entry for the next two weeks.
+[Here](GSoC_blog/Weeks_3and4), you can find the entry for the next two weeks.
 
 #References
 
@@ -175,4 +175,4 @@ The output of the program is a table showing the scores, lengths and positions o
 [Compiler flags for profiling](http://www.haskell.org/ghc/docs/latest/html/users_guide/runtime-control.html)  
 [hp2pretty](https://hackage.haskell.org/package/hp2pretty)  
   
-[Back](/GSoC_blog) to main page.
+[Back](GSoC_blog) to main page.

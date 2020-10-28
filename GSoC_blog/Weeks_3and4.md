@@ -99,12 +99,12 @@ For the method *merge1* the values increased which might also be caused by the u
 
 </div>
 #Next Weeks
-[Here](/GSoC_blog/Week_5), you can find the entry for the next week.
+[Here](GSoC_blog/Week_5), you can find the entry for the next week.
 
 #References
 
 [The vector package](http://hackage.haskell.org/package/vector)  
 [The ADPfusion package](http://hackage.haskell.org/package/ADPfusion)  
 
-[Back](/GSoC_blog) to main page.  
-[Previous weeks](/GSoC_blog/Weeks_1and2).
+[Back](GSoC_blog) to main page.  
+[Previous weeks](GSoC_blog/Weeks_1and2).

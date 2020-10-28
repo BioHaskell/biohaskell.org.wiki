@@ -6,7 +6,7 @@ FlowSim is a suite of tools for simulating the 454 pyrosequencing process.  It i
 
 ## Installation
 
-Please see the [installation instructions](/Installation), with the following caveat:  the old version of flower (i.e. version 0.2.8) requires bio >0.4, but there was an incompatible change in 0.5.
+Please see the [installation instructions](Installation), with the following caveat:  the old version of flower (i.e. version 0.2.8) requires bio >0.4, but there was an incompatible change in 0.5.
 
 If you have ghc and cabal installed, a simple
 

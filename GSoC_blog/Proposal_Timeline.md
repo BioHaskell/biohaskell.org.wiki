@@ -45,5 +45,5 @@ Milestone 4: Have a parallelization of the program and a plan (and possibly more
 Milestone 5: Have a complete documentation and possibly a web application.
   
   
-[Back](/GSoC_blog) to main page.
+[Back](GSoC_blog) to main page.
 

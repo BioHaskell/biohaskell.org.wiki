@@ -112,11 +112,11 @@ After:
 </div>
 
 #Next Weeks
-[Here](/GSoC_blog/Weeks_8and9), you can find the entry for the next two weeks.
+[Here](GSoC_blog/Weeks_8and9), you can find the entry for the next two weeks.
 
 
 #References
 
 
-[Back](/GSoC_blog) to main page.  
-[Previous weeks](/GSoC_blog/Week_5).  
+[Back](GSoC_blog) to main page.  
+[Previous weeks](GSoC_blog/Week_5).  

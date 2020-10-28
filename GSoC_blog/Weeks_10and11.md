@@ -95,12 +95,12 @@ I included parBuffer in *merge_aligns*, since it has the lowest memory consumtio
   
 #Next Weeks
 
-[Here](/GSoC_blog/Weeks_12and13), you can find the entry for the next two weeks.  
+[Here](GSoC_blog/Weeks_12and13), you can find the entry for the next two weeks.  
   
 #References
 [Judy arrays on Wikipedia](http://en.wikipedia.org/wiki/Judy_array)  
 [Judy arrays on hackage](http://hackage.haskell.org/package/judy-0.2.2/docs/Data-Judy.html)  
   
   
-[Back](/GSoC_blog) to main page.  
-[Previous weeks](/GSoC_blog/Weeks_8and9).
+[Back](GSoC_blog) to main page.  
+[Previous weeks](GSoC_blog/Weeks_8and9).

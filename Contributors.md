@@ -9,4 +9,4 @@ Contributors to BioHaskell project:
 - Patrick Chilton
 - Sarah Berkemer
 
-See also [Community](/Community) page.
+See also [Community](Community) page.

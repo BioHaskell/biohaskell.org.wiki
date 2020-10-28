@@ -102,5 +102,5 @@ The profiling runs are done using the parameters +RTS -s -H1G -A4M -N .
 #References
   
   
-[Back](/GSoC_blog) to main page.  
-[Previous weeks](/GSoC_blog/Weeks_10and11).
+[Back](GSoC_blog) to main page.  
+[Previous weeks](GSoC_blog/Weeks_10and11).

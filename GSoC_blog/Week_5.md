@@ -59,10 +59,10 @@ Last week, I already changed the trans_align method using *unfoldr*. This week I
 
 #Next weeks
 
-[Here](/GSoC_blog/Weeks_6and7), you can find the entry for the next two weeks.
+[Here](GSoC_blog/Weeks_6and7), you can find the entry for the next two weeks.
 
 #References
 About [Haskell core](http://www.haskellforall.com/2012/10/hello-core.html).
 
-[Back](/GSoC_blog) to main page.  
-[Previous weeks](/GSoC_blog/Weeks_3and4).
+[Back](GSoC_blog) to main page.  
+[Previous weeks](GSoC_blog/Weeks_3and4).

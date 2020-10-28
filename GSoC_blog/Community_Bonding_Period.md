@@ -15,4 +15,4 @@ The Community Bonding Period is a period of 4 weeks for students and mentors to 
 - visited Vienna (and one of my mentors)
 
 
-[Back](/GSoC_blog) to main page.
+[Back](GSoC_blog) to main page.

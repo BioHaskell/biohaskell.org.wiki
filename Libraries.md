@@ -3,7 +3,7 @@ libraries and their current state.
 
 # General
 
-## Shared definitions library: [biocore](/Libraries/biocore)
+## Shared definitions library: [biocore](Libraries/biocore)
 
 [biocore on hackage](http://hackage.haskell.org/package/biocore)
 
@@ -70,7 +70,7 @@ For reading BAM files (which are *B*inary SAM files), there is a [samtools](http
 
 ## Parsing parameter files
 
-### [Biobase](/Libraries/Biobase)
+### [Biobase](Libraries/Biobase)
 
 Work with RNA secondary structure parameter files, transform strings into highly efficient internal format and some functions for dealing with Infernal covariance models. The library will be extended with several "DataSource"s soon. This will allow users to import typical data easily.
 
@@ -132,7 +132,7 @@ Work with RNA secondary structure parameter files, transform strings into highly
 
 ## Folding
 
-### [RNAFold](/Libraries/RNAFold)
+### [RNAFold](Libraries/RNAFold)
 
 - vienna rnafold v2.0
 - im- and exporting of turner and vienna tables
@@ -175,7 +175,7 @@ skin. The library is the Haskell port of the [Emokit](https://github.com/qdot/em
 writing seems to be more stable and comes with versatile
 non-Haskell-programmer tools.
 
-# *Deprecated: [bio](/Libraries/Bio)*
+# *Deprecated: [bio](Libraries/Bio)*
 
 This library contains data types for sequences and various kinds of alignments.
 Functionality for reading and writing many different file formats.  Development is 

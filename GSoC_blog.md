@@ -17,7 +17,7 @@ This page serves as a blog during the time of the GSoC to document my work on th
 Transitive alignments are a new and challenging idea, as they provide a completely new approach to an relatively old problem regarding bioinformatics. Alignments are mostly used to find homolog sequences. Depending on the reference sequences found in sequence databases, the scores may be quite low even for correct results. This is due to the fact that large sequence databases are barely curated and so, they are error-prone due to inaccurate data. Transitive alignments try to avoid this problem by scoring more than one alignment, namely at least two alignments using different databases. In this way, the trade-off between large uncurated and small curated sequence databases can be used efficiently. Thus, using transitive alignments, the uncurated databases can be used to explore a large number of sequences, whereas the small curated databases serve as a good reference and decrease the amount of mistakes. In this way, the sensitivity for finding homolog sequences is increased and the use of different databases results in longer, less error-prone alignments than the ones found by usual alignment programs.  
 The program is written in Haskell, a functional programming language, which is a good choice for problems having a mathematical basis. Additionally, Haskell provides nice and helpful approaches for high-performance (e.g. vector and ADPfusion libraries), parallelism (e.g. repa and parallel packages) and concepts as software transactional memory (STM).
   
-The wiki page for the transalign project can be seen [here](/GSOC/transalign) and the corresponding paper can be found [here](http://dx.plos.org/10.1371/journal.pone.0054422).
+The wiki page for the transalign project can be seen [here](GSOC/transalign) and the corresponding paper can be found [here](http://dx.plos.org/10.1371/journal.pone.0054422).
 
 ##Description
 
@@ -47,7 +47,7 @@ In my proposal I wrote a detailed timeline about what I plan to do during the we
 
 ##Proposal Timeline
 
-The timeline I wrote in my proposal can be seen [here](/GSoC_blog/Proposal_Timeline).
+The timeline I wrote in my proposal can be seen [here](GSoC_blog/Proposal_Timeline).
 
 ##Work in Progress
 
@@ -60,9 +60,9 @@ cc Miran Lipovača)
 In this subsection I plan to do a (bi-)weekly post to let you know what I did the last week(s) and what I plan to do in the following week(s). This might differ from the timeline I originally wrote. ;)
 
 
-- [Community Bonding Period](/GSoC_blog/Community_Bonding_Period)  
-- [First and second week](/GSoC_blog/Weeks_1and2)
-- [3rd and 4th week](/GSoC_blog/Weeks_3and4)
+- [Community Bonding Period](GSoC_blog/Community_Bonding_Period)  
+- [First and second week](GSoC_blog/Weeks_1and2)
+- [3rd and 4th week](GSoC_blog/Weeks_3and4)
 - [5th week](http://biohaskell.org/GSoC_blog/Week_5)
 - [6th and 7th week](http://biohaskell.org/GSoC_blog/Weeks_6and7)
 - [8th and 9th week](http://biohaskell.org/GSoC_blog/Weeks_8and9)

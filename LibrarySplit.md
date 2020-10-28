@@ -1,5 +1,5 @@
 *This page is deprecated*
-*Current list of libraries is on the [Libraries](/Libraries) page.
+*Current list of libraries is on the [Libraries](Libraries) page.
 
 # new libraries
 
