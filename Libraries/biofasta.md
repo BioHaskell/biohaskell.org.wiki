@@ -1,7 +1,3 @@
----
-title: biofasta
-toc: no
-...
 
 # The biofasta library
 

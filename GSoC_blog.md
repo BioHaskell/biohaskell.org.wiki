@@ -1,7 +1,3 @@
----
-title: GSoC 2014 - Transalign
-toc: yes
-...
 
 
 <div style="width:100; font-size:80%; text-align:center; float: right;"><img  style="float: right" src="http://s3.amazonaws.com/lyah/sun.png" alt="alternate text" width="width" height="height" style="padding-bottom: 1.0em;" />

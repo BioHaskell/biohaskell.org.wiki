@@ -1,7 +1,3 @@
----
-title: kmx
-toc: no
-...
 
 ## Counting k-mers 
 

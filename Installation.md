@@ -1,6 +1,3 @@
----
-toc: no
-...
 There are several methods for acquiring and installing software written in Haskell.
 Ideally, the software you need is packaged by your OS distribution, and just an *apt-get*, *yum* or similar command away.
 The advantages of this are many, you are likely to get a well-tested version that integrates well with the other tools

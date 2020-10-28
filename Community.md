@@ -1,7 +1,3 @@
----
-toc: no
-categories: people
-...
 
 # Resources
 

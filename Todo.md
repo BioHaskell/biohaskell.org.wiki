@@ -1,7 +1,3 @@
----
-title: Todo
-toc: yes
-...
 
 # A "global" todo list
 

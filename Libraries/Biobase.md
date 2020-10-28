@@ -1,8 +1,3 @@
----
-title: The Biobase Library
-categories: libraries
-toc: yes
-...
 # Overview
 
 Biobase contains functions for dealing with special file formats relevant for the task of RNA secondary structure determination.

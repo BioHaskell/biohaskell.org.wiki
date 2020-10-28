@@ -1,7 +1,3 @@
----
-title: Biohaskell
-toc: no
-...
 # Welcome to Biohaskell!
 
 Here you can find information on using the [Haskell](http://haskell.org/) programming language to solve bioinformatics problems.

@@ -1,8 +1,3 @@
----
-title: The Bio Library
-toc: yes
-categories: libraries
-...
 # Overview
 
 This library has been developed over the last few years, and has been used in a number of [applications](/Applications).

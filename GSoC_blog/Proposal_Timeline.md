@@ -1,7 +1,3 @@
----
-title: Proposal Timeline
-toc: no
-...
 
 <div style="width:100; font-size:60%; text-align:center; float: right;"><img  style="float: right" src="http://s3.amazonaws.com/lyah/bomb.png" alt="alternate text" width="width" height="height" style="padding-bottom: 1.0em;" />
    

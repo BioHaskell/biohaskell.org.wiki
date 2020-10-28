@@ -1,8 +1,3 @@
----
-title: FlowSim - a simulation pipeline for pyrosequencing data
-toc: no
-categories: applications 454
-...
 
 # FlowSim
 

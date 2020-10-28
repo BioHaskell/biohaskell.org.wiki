@@ -1,5 +1,3 @@
----
-...
 An important goal of the BioHaskell effort is to organize libraries.  Below is the list of the various
 libraries and their current state.
 

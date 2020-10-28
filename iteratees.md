@@ -1,7 +1,3 @@
----
-title: Iteratees
----
-
 The enumerator and iteratee libraries are cool. The reason why I am switching to iteratee is **zip**. If **f** and **g** are two complex functions that turn multi-gigabyte files into final data structures, then **Iteratee.zip f g** will produce the two data structures in one pass.
 
 And **><>** can combine *enumeratees*.

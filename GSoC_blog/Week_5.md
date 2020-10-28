@@ -1,7 +1,3 @@
----
-title: GSoC blog - 5th Week
-toc: yes
-...
 
 <figure>
 <div style="width:50; font-size:60%; text-align:center; float: right;">

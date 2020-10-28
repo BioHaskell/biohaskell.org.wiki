@@ -1,6 +1,3 @@
----
-toc: no
-...
 # Installation
 
 There are a few options when it comes to installation of programs in Haskell, the easiest

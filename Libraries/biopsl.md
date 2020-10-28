@@ -1,7 +1,3 @@
----
-title: biopsl
-toc: no
-...
 
 # The biopsl library
 

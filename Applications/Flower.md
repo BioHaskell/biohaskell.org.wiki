@@ -1,8 +1,3 @@
----
-title: Flower - extracting information from SFF files
-categories: applications 454
-toc: no
-...
 # Flower - extracting information from SFF files
 
 One of the second generation sequencing technologies is 454 pyrosequencing, which produces output in the

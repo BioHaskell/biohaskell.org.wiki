@@ -1,8 +1,3 @@
----
-title: Varan - a variant analyzer
-categories: applications SNPs
-toc: no
-...
 # Varan
 
 Varan is an application for analyzing variants.  It reads input in `mpileup` format and can output a variety of global and per-site statistics.  This is a work in progress, please contact [me](mailto:ketil@malde.org) if you are interested in using it.

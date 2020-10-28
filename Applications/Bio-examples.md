@@ -1,7 +1,3 @@
----
-toc: no
-title: Examples
-...
 # Examples from the [bio](/Libraries/Bio) library
 
 The 'bio' library contains a directory /examples that are intended to

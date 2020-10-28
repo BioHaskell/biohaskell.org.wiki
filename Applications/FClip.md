@@ -1,8 +1,3 @@
----
-title: FClip - applying trimming to SFF files
-categories: applications 454
-toc: no
-...
 # FClip - applying trimming to SFF files
 
 FClip is part of the [biosff](/Libraries/biosff) library, and provides options to clip the reads in an SFF file for
