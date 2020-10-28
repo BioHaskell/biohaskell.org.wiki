@@ -30,4 +30,4 @@ Recover corrupt SFF files.  This was useful on one occasion, but I haven't seen 
 
 ## FRename
 
-When using [FlowSim](/Applications/FlowSim) to simulate reads, it is possible that different reads get the same name, which might confuse some tools.  This renames all reads in a set of SFF files by tacking on a serial number.
+When using [FlowSim](Applications/FlowSim) to simulate reads, it is possible that different reads get the same name, which might confuse some tools.  This renames all reads in a set of SFF files by tacking on a serial number.
